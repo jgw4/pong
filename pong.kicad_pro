@@ -251,8 +251,8 @@
           "drill": 0.0
         },
         {
-          "diameter": 1.524,
-          "drill": 0.889
+          "diameter": 1.905,
+          "drill": 0.762
         }
       ],
       "zones_allow_external_fillets": false
