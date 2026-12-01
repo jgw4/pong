@@ -1,8 +1,8 @@
 # About This Project
 
-This repository contains an in-progress cleanroom reverse-engineering of the PCB for the original "PONG" arcade game released in 1972. A series of schematics is being created natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original single-page released schematic from years ago. This schematic is then linked to a pcb file, which is ultimately intended to closely replicate the original Pong revision E circuit board, ideally as a 1:1 replacement.
+This repository contains an in-progress reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1972. A series of schematics is being created natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. This schematic will be used to help build a pcb file, which is ultimately intended to closely replicate the original Pong revision E circuit board, ideally as a 1:1 replacement in both appearance and function.
 
-I am aware of a few errors in every available version of the schematic. This project is attempting to correct those errors and present for the first time a complete error-free schematic.
+I am aware of a few errors in every available version of the schematic. This project is attempting to correct every known error and present for the first time a complete "error-free" schematic, as far as parity with the actual PCBs are concerned.
 
 The hope is that this can serve as:
 1) a teaching tool for others who want to learn TTL logic
@@ -12,14 +12,28 @@ The hope is that this can serve as:
 
 There are a few very useful documentation pieces out there, such as a 106-page dissection of the game by Dr. Hugo R. Holden, which I have mirrored within /doc/ in this repository.
 
-# Status
+# Plan/Progress
 
 This project is in very early stages. I have been working on this board on and off as other projects in my life come and go. If you have interest in this project, such as contributing information about the board, furthering the project, or whatever else, feel free to submit a PR or reach out.
 
-## Schematic
+## Roadmap
 
-The schematic is not yet complete, although all used chip symbols are placed on the root sheet
+Below is the roadmap to see this project to completion, based on my guess of how things will proceed:
 
-## PCB
+1. Initial Schematic drawing - DONE
+2. PCB Border and component layout - 85% Complete (ICs fully placed, still R C and D left)
+3. Initial tracerouting front - 50% Complete
+4. Initial tracerouting back - 0% Complete
+5. Initial DRC check - 0% Complete
+6. Second Schematic editing pass - 0% Complete
+7. Second DRC check - 0% Complete
+8. Dimensional checks (mils grid compliance, edge connector sizing, H/V alignment of vias) - 0% Completed
+9. DIP Solderpad resizing/matching to reference - 0% complete
+10. Trace path final sizing arcing, angling, corner squaring - 0% Complete
+11. Final DRC check - 0% Complete
+12. First prototype - 0% Complete
+13. 
 
-TTL chips are roughly aligned in their final grid, although all other elements of the board are yet to be drawn or determined
+## Future Plans
+
+Stay tuned for future info on "pongprobe", a diagnostic tool I would like to design that plugs into the edge connector of the pong board and provides diagnostic information to the user about faults on the board, to make troubleshooting easier.
