@@ -4752,6 +4752,36 @@
 		)
 		(uuid "f6c49d09-29b1-4e23-a8be-edceabf67840")
 	)
+	(label "D2"
+		(at 217.17 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "715237b2-ac3b-4d69-a762-da3f4870ccb4")
+	)
+	(label "B2"
+		(at 217.17 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9962d292-771a-4e8a-a18f-c6ca6eebc71d")
+	)
+	(label "C2"
+		(at 217.17 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a112017-1afc-4a1b-a273-a8a377b7fa4d")
+	)
 	(global_label "{slash}HSYNC"
 		(shape input)
 		(at 147.32 74.93 180)

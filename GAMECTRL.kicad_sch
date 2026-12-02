@@ -4470,9 +4470,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "NEED G1B"
+	(text "BRIDGES TWO INSTANCES OF G1B"
 		(exclude_from_sim no)
-		(at 175.26 83.82 0)
+		(at 166.116 84.582 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4551,6 +4551,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76a398f8-4f47-420b-a23f-3f547a5a3f6c")
+	)
+	(junction
+		(at 184.15 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "778decfb-8a13-4071-a244-f3d902435020")
 	)
 	(junction
 		(at 74.93 48.26)
@@ -5030,6 +5036,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 82.55) (xy 184.15 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73c0d900-0d6f-4203-b1f3-c314ca218ae3")
+	)
+	(wire
+		(pts
 			(xy 139.7 137.16) (xy 143.51 137.16)
 		)
 		(stroke
@@ -5130,7 +5146,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 80.01) (xy 184.15 93.98)
+			(xy 184.15 80.01) (xy 184.15 82.55)
 		)
 		(stroke
 			(width 0)
@@ -5270,6 +5286,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 82.55) (xy 170.18 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa3a4c31-897c-4eda-96fc-4d7c87b2c7a0")
+	)
+	(wire
+		(pts
 			(xy 71.12 120.65) (xy 71.12 123.19)
 		)
 		(stroke
@@ -5297,6 +5323,16 @@
 			(type default)
 		)
 		(uuid "b2cdcf56-007e-4d7c-96b2-acb82f8b215d")
+	)
+	(wire
+		(pts
+			(xy 170.18 73.66) (xy 170.18 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b70be91b-d127-4734-8bae-8d9d894540d1")
 	)
 	(wire
 		(pts
@@ -5644,6 +5680,30 @@
 			)
 		)
 	)
+	(global_label "TOGAMECTL"
+		(shape input)
+		(at 170.18 73.66 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f92bf1c-7cfd-42ae-9d81-1629ded15859")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.18 60.152 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "{slash}ATTRACT"
 		(shape input)
 		(at 138.43 24.13 0)
@@ -5788,7 +5848,7 @@
 			)
 		)
 	)
-	(global_label "PAD2"
+	(global_label "PAD1"
 		(shape input)
 		(at 184.15 99.06 180)
 		(fields_autoplaced yes)
@@ -5908,7 +5968,7 @@
 			)
 		)
 	)
-	(global_label "PAD1"
+	(global_label "PAD2"
 		(shape input)
 		(at 184.15 74.93 180)
 		(fields_autoplaced yes)
