@@ -22,8 +22,8 @@ Below is the roadmap to see this project to completion, based on my guess of how
 
 1. Initial Schematic drawing - DONE
 2. PCB Border and component layout - 85% Complete (ICs fully placed, still R C and D left)
-3. Initial tracerouting front - 50% Complete
-4. Initial tracerouting back - 0% Complete
+3. Initial tracerouting front - 75% Complete
+4. Initial tracerouting back - 75% Complete
 5. Initial DRC check - 0% Complete
 6. Second Schematic editing pass - 0% Complete
 7. Second DRC check - 0% Complete
@@ -32,7 +32,19 @@ Below is the roadmap to see this project to completion, based on my guess of how
 10. Trace path final sizing arcing, angling, corner squaring - 0% Complete
 11. Final DRC check - 0% Complete
 12. First prototype - 0% Complete
-13. 
+13. ???
+14. Profit?
+
+## Fixed Schematic Errata
+These errors were found amongst the newer translated schematics by treating the PCB scan's traces as definitive
+
+* H1C pins 9 and 10 are switched, 9 should be connected to vreset (original atari schematic is correct)
+* C5 pin mapping should be: 7-A,1-B,2-C,6-D (noted by lakeside arcade)
+* G1B pins 5 and 6 are switched, 6 should be /HVID and 5 should be /VVID (original atari schematic is correct)
+* C1D PINS 12 and 13 are switched, 12 should be ATTRACT and 13 should be SC (original atari schematic is correct)
+* Global net label for VPOS256 was missing between pins 15 of A3 and pin 5 of E2B on sheet "VBALLCNTR" (original schematic showed this connection)
+* Connection for net "VPOS16" was missing between A3 pin 14 and C3 pin 2 on sheet "VBALLCNTR"(original schematic showed this connection)
+* Connection for net "VPOS32" was missing between A3 pin 13 and C3 pin 4 on sheet "VBALLCNTR" (original schematic showed this connection)
 
 ## Future Plans
 
