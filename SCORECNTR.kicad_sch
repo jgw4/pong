@@ -5349,26 +5349,6 @@
 		)
 		(uuid "ff6eefb4-8534-4b4c-8e34-3f0c0925790f")
 	)
-	(label "HVID"
-		(at 69.85 34.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2ecc5759-4fa6-41b2-9201-ffef410b779c")
-	)
-	(label "{slash}MISS"
-		(at 97.79 36.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e225ee90-1add-4305-a141-775493075106")
-	)
 	(global_label "SCORE2_10"
 		(shape input)
 		(at 134.62 182.88 0)
@@ -5574,6 +5554,54 @@
 		(uuid "2984c620-5296-4b0c-86e5-91b0b72e87bc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 15.5206 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "HVID"
+		(shape input)
+		(at 69.85 34.29 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "48495e74-fcca-41ee-abfa-a083f2d5e823")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.85 27.0109 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "{slash}MISS"
+		(shape input)
+		(at 100.33 36.83 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e750f24-8d37-4841-bd33-4eb3cb581aff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.33 45.6209 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

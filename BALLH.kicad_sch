@@ -4215,7 +4215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ef53e16-3b3b-49c4-9976-32982e9ca723")
-		(property "Reference" "UH7"
+		(property "Reference" "UG7"
 			(at 83.4233 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4321,7 +4321,7 @@
 		(instances
 			(project "pong"
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/1fda723e-6d4f-42f2-a1c8-d6fe6cac62c9"
-					(reference "UH7")
+					(reference "UG7")
 					(unit 1)
 				)
 			)
@@ -4924,7 +4924,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a248959a-d346-4d61-aba1-e4718cf4b690")
-		(property "Reference" "UG7"
+		(property "Reference" "UH7"
 			(at 83.4233 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5030,7 +5030,7 @@
 		(instances
 			(project "pong"
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/1fda723e-6d4f-42f2-a1c8-d6fe6cac62c9"
-					(reference "UG7")
+					(reference "UH7")
 					(unit 1)
 				)
 			)

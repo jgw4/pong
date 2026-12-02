@@ -3082,7 +3082,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 73.66) (xy 106.68 73.66)
+			(xy 106.68 73.66) (xy 109.22 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3650,7 +3650,7 @@
 			)
 		)
 	)
-	(global_label "HIT SOUND EN"
+	(global_label "HIT SOUND"
 		(shape input)
 		(at 82.55 96.52 0)
 		(fields_autoplaced yes)
@@ -3767,30 +3767,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "HIT SOUND EN"
-		(shape input)
-		(at 106.68 109.22 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f2b0a794-0473-40a9-a4d5-2335d72d6441")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 123.4538 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
