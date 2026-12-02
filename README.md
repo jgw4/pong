@@ -35,6 +35,9 @@ Below is the roadmap to see this project to completion, based on my guess of how
 13. ???
 14. Profit?
 
+extra to do:
+replace "/" prefixes representing overbar on net labels with KiCad-friendly "~"
+
 ## Fixed Schematic Errata
 These errors were found amongst the newer translated schematics by treating the PCB scan's traces as definitive
 
@@ -45,6 +48,9 @@ These errors were found amongst the newer translated schematics by treating the 
 * Global net label for VPOS256 was missing between pins 15 of A3 and pin 5 of E2B on sheet "VBALLCNTR" (original schematic showed this connection)
 * Connection for net "VPOS16" was missing between A3 pin 14 and C3 pin 2 on sheet "VBALLCNTR"(original schematic showed this connection)
 * Connection for net "VPOS32" was missing between A3 pin 13 and C3 pin 4 on sheet "VBALLCNTR" (original schematic showed this connection)
+* Renamed net on "SOUND" between C2A pin 6 and C3A pin 1 as "HIT SOUND" from "HIT SOUND EN". removed net label "HIT SOUND" from pin 3 of C3A. this was done to enforce like nets
+* A2A was erroneously labeled as H2A on sheet "VBALLCTRL" on the 2007 revision of the schematic.
+* some pin mappings between A3 and B3 were incorrect. pins 1 should connect together to +3v, and A3 pin 10 connect with B3 pin 7 to +5V
 
 ## Future Plans
 
