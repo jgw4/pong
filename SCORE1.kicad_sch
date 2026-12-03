@@ -3425,21 +3425,17 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "PIN 2 MAY BE CONNECTED"
-		(exclude_from_sim no)
-		(at 26.924 50.038 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0fa87ed2-50c2-46c7-99cb-311ee7d8a069")
-	)
 	(junction
 		(at 88.9 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "11016fb0-e0c3-4034-b082-e38283a377ee")
+	)
+	(junction
+		(at 31.75 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "407abaad-29fb-4e90-8324-19f9946a0013")
 	)
 	(junction
 		(at 213.36 149.86)
@@ -3476,10 +3472,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef651a2c-0a69-439d-bcd5-f2fbe4da2cf1")
-	)
-	(no_connect
-		(at 35.56 54.61)
-		(uuid "877bbc69-0603-40bd-a6ed-53d45cddad64")
 	)
 	(wire
 		(pts
@@ -3583,6 +3575,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 54.61) (xy 35.56 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21c85d23-43c0-42a7-bbe9-6bc70f8b845a")
+	)
+	(wire
+		(pts
 			(xy 124.46 90.17) (xy 124.46 97.79)
 		)
 		(stroke
@@ -3600,6 +3602,16 @@
 			(type default)
 		)
 		(uuid "27c3071d-23ee-4921-893b-6945cfea7e85")
+	)
+	(wire
+		(pts
+			(xy 31.75 54.61) (xy 31.75 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bf0086b-d798-44a4-8685-d715ccb962ac")
 	)
 	(wire
 		(pts
@@ -3653,7 +3665,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 46.99) (xy 31.75 62.23)
+			(xy 31.75 46.99) (xy 31.75 54.61)
 		)
 		(stroke
 			(width 0)

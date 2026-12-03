@@ -5495,7 +5495,7 @@
 	)
 	(global_label "MISSED"
 		(shape input)
-		(at 25.4 167.64 180)
+		(at 25.4 172.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5505,7 +5505,7 @@
 		)
 		(uuid "232f7819-dc0c-4a78-961d-59fae18264d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 15.5206 167.64 0)
+			(at 15.5206 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5831,7 +5831,7 @@
 	)
 	(global_label "R"
 		(shape input)
-		(at 25.4 172.72 180)
+		(at 25.4 167.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5841,7 +5841,7 @@
 		)
 		(uuid "d7c4960d-5588-4b05-b15d-866fe012b37a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 15.5206 172.72 0)
+			(at 15.5206 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

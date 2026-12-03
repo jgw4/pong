@@ -39,7 +39,8 @@ extra to do:
 replace "/" prefixes representing overbar on net labels with KiCad-friendly "~"
 
 ## Fixed Schematic Errata
-These errors were found amongst the newer translated schematics by treating the PCB scan's traces as definitive
+below is my complete list of errata I found while working on this project, for either or both of the new 16-page schematics in the doc folder.
+These errors were found by treating the PCB scan's traces as definitive and checking first for redrawing translation mistakes on my end, then if ambiguity remained referencing the original 1 page Atari schematic.
 
 * H1C pins 9 and 10 are switched, 9 should be connected to vreset (original atari schematic is correct)
 * C5 pin mapping should be: 7-A,1-B,2-C,6-D (noted by lakeside arcade)
@@ -51,6 +52,14 @@ These errors were found amongst the newer translated schematics by treating the 
 * Renamed net on "SOUND" between C2A pin 6 and C3A pin 1 as "HIT SOUND" from "HIT SOUND EN". removed net label "HIT SOUND" from pin 3 of C3A. this was done to enforce like nets
 * A2A was erroneously labeled as H2A on sheet "VBALLCTRL" on the 2007 revision of the schematic.
 * some pin mappings between A3 and B3 were incorrect. pins 1 should connect together to +3v, and A3 pin 10 connect with B3 pin 7 to +5V
+* F5A pins 2 and 3 are switched, pin 2 should be "R" and 3 should be the "MISSED" net (original schematic showed this connection)
+* Added global net label "R" between H3B pin 8 and H4B pin 5 (original schematic showed this connection)
+* Added global net label "L" between H3B pin 8 and H4D pin 13 (original schematic showed this connection)
+* Renamed net "CLK" as "CLOCK" to clarify they are the same net
+* Renamed nets "V RESET", "H RESET", "/V RESET", "/H RESET" to same without spaces for DRC consistency.
+* on Paddle2 Pins 8,11 on A8 were mismapped to A7 pins 4,5. A8 pin 8 maps to A7 pin 5, relabeled as C2, A8p11 maps to A7p4 and relabeled as D2. the original schematic is correct but it is hard to read.
+* on Paddle1 pins 9,10, and 12 of A7 were mismapped to pins 9,12+1,and 8 respectively. they have been corrected to match the original schematic
+* G5A had pin 1 and 2 connections and net labels swapped for pins 1 and 2, 1 should be "4V" and "2" should be "VBLANKING" 
 
 ## Future Plans
 

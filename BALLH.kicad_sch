@@ -3556,7 +3556,7 @@
 		)
 		(uuid "fdf550ed-8381-4060-8c0b-52c09183cea1")
 	)
-	(global_label "CLK"
+	(global_label "CLOCK"
 		(shape input)
 		(at 68.58 83.82 180)
 		(fields_autoplaced yes)
@@ -3724,7 +3724,7 @@
 			)
 		)
 	)
-	(global_label "CLK"
+	(global_label "CLOCK"
 		(shape input)
 		(at 68.58 133.35 180)
 		(fields_autoplaced yes)
