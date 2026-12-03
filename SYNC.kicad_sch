@@ -5052,6 +5052,30 @@
 			)
 		)
 	)
+	(global_label "P{slash}U"
+		(shape input)
+		(at 187.96 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ee452401-fcb4-4811-80e6-daa12e9a150a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 181.0438 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "4V"
 		(shape input)
 		(at 95.25 135.89 180)
@@ -5287,7 +5311,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 85.09 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5793,7 +5817,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 200.66 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5871,7 +5895,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 64.77 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7157,7 +7181,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 107.95 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7663,7 +7687,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 59.69 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7741,7 +7765,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 233.68 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)

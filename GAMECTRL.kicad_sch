@@ -6355,6 +6355,30 @@
 			)
 		)
 	)
+	(global_label "P{slash}U"
+		(shape input)
+		(at 234.95 116.84 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8460cda2-d9c9-438c-9437-8b0923fa443c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.95 109.9238 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SERVE"
 		(shape input)
 		(at 242.57 127 0)
@@ -7479,7 +7503,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 93.726 36.576 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8832,7 +8856,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 201.676 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9017,7 +9041,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 159.766 23.876 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9638,7 +9662,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 55.626 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9895,7 +9919,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 26.416 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)

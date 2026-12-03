@@ -3476,6 +3476,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 77.47) (xy 144.78 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f23dd10-c0f6-49f7-93bd-f8e8cd24625a")
+	)
+	(wire
+		(pts
 			(xy 147.32 154.94) (xy 93.98 154.94)
 		)
 		(stroke
@@ -3513,6 +3523,16 @@
 			(type default)
 		)
 		(uuid "40615c7b-0458-40fa-9306-1c74b7192acc")
+	)
+	(wire
+		(pts
+			(xy 144.78 90.17) (xy 148.59 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a63ba64-af7b-4fe7-ac16-c792506eb360")
 	)
 	(wire
 		(pts
@@ -3576,16 +3596,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 85.09) (xy 148.59 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59657abf-5c96-434d-b403-8d995eabf562")
-	)
-	(wire
-		(pts
 			(xy 74.93 63.5) (xy 59.69 63.5)
 		)
 		(stroke
@@ -3603,6 +3613,16 @@
 			(type default)
 		)
 		(uuid "6ac3548b-b402-473d-ba20-b6946a7b92e9")
+	)
+	(wire
+		(pts
+			(xy 142.24 85.09) (xy 148.59 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6be8e711-91fa-42ba-8ce4-32eb1ce0ca6b")
 	)
 	(wire
 		(pts
@@ -3793,16 +3813,6 @@
 			(type default)
 		)
 		(uuid "dafe1f01-9fcd-4232-b071-09767cefd026")
-	)
-	(wire
-		(pts
-			(xy 144.78 77.47) (xy 144.78 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbd76526-2c46-416f-9440-760321901f75")
 	)
 	(wire
 		(pts
@@ -4026,7 +4036,7 @@
 	)
 	(global_label "{slash}HSYNC"
 		(shape input)
-		(at 148.59 90.17 180)
+		(at 142.24 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4036,7 +4046,7 @@
 		)
 		(uuid "f7e74695-065d-483e-a142-92042f5229d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.0452 90.17 0)
+			(at 131.6952 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4204,8 +4214,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 135.636 120.65 0)
+		(property "Value" "+5V"
+			(at 134.112 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4557,7 +4567,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 167.64 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5146,7 +5156,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 125.73 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)

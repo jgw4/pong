@@ -12,9 +12,57 @@ The hope is that this can serve as:
 
 There are a few very useful documentation pieces out there, such as a 106-page dissection of the game by Dr. Hugo R. Holden, which I have mirrored within /doc/ in this repository.
 
+# About the board
+
+## Physical
+
+* Dimensions: 15550x8660 mils excluding edge connector
+* Mounting hole dimensions: 15000x8000 mils (best estimate from scan)
+* DIP socket spacing: 1350x850 mils
+* Closest Board Font: Routed Gothic
+* Edge connector:.156" pitch 22 position, both sides
+
+## Additional Features
+
+* WIP: optional soldermask and silkscreen layers for ease of assembly and protection.
+
+# Fixed Schematic Errata
+Below is my complete list of errata I found while working on this project, for either or both of dan Boris' 16-page schematics in the doc folder.
+These errors were found by treating the PCB scan's traces as definitive and checking first for schematic/trace translation mistakes on my end, then if ambiguity remained referencing the original 1 page Atari schematic.
+
+* H1C pins 9 and 10 are switched, 9 should be connected to vreset (original atari schematic is correct)
+* C5 pin mapping should be: 7-A,1-B,2-C,6-D (noted by lakeside arcade)
+* G1B pins 5 and 6 are switched, 6 should be /HVID and 5 should be /VVID (original atari schematic is correct)
+* C1D PINS 12 and 13 are switched, 12 should be ATTRACT and 13 should be SC (original atari schematic is correct)
+* Global net label for VPOS256 was missing between pins 15 of A3 and pin 5 of E2B on sheet "VBALLCNTR" (original schematic showed this connection)
+* Connection for net "VPOS16" was missing between A3 pin 14 and C3 pin 2 on sheet "VBALLCNTR"(original schematic showed this connection)
+* Connection for net "VPOS32" was missing between A3 pin 13 and C3 pin 4 on sheet "VBALLCNTR" (original schematic showed this connection)
+* Renamed net on "SOUND" between C2A pin 6 and C3A pin 1 as "HIT SOUND" from "HIT SOUND EN". removed net label "HIT SOUND" from pin 3 of C3A. this was done to enforce like nets
+* A2A was erroneously labeled as H2A on sheet "VBALLCTRL" on the 2007 revision of the schematic.
+* some pin mappings between A3 and B3 were incorrect. pins 1 should connect together to +3v, and A3 pin 10 connect with B3 pin 7 to +5V
+* F5A pins 2 and 3 are switched, pin 2 should be "R" and 3 should be the "MISSED" net (original schematic showed this connection)
+* Added global net label "R" between H3B pin 8 and H4B pin 5 (original schematic showed this connection)
+* Added global net label "L" between H3B pin 8 and H4D pin 13 (original schematic showed this connection)
+* Renamed net "CLK" as "CLOCK" to clarify they are the same net
+* Renamed nets "V RESET", "H RESET", "/V RESET", "/H RESET" to same without spaces for DRC consistency.
+* on Paddle2 Pins 8,11 on A8 were mismapped to A7 pins 4,5. A8 pin 8 maps to A7 pin 5, relabeled as C2, A8p11 maps to A7p4 and relabeled as D2. the original schematic is correct but it is hard to read.
+* on Paddle1 pins 9,10, and 12 of A7 were mismapped to pins 9,12+1,and 8 respectively. they have been corrected to match the original schematic
+* G5A had pin 1 and 2 connections and net labels swapped for pins 1 and 2, 1 should be "4V" and "2" should be "VBLANKING" 
+* Added missing "CLOCK" net label after E7B pin 8 
+* Renamed G7 pin 10 net from "~HBLANK" to "/HBLANKING" to indicate like nets
+* In progress: reworked the depiction of the power network to be more clear. created pullup network "P/U" instead of the older style resistor symbol with arrow
+* Connected B5 pin 10 to the pullup network. original schematic showed this connection.
+* connected pins 3 and 11 of F2 to the pullup net. pins were not notated on any schematic but traces show them connected to the net.
+* connected pin 10 of UC8 to the pullup net, after /SRST.
+* connected pins 1 of A3 and B3 to the pullup net instead of 5V
+* added E7 pins 10 and 13 to the pullup net. this was not on any schematic but was present on the traces.
+* E7 pins 1 and 4 are not connected. only pin 1 is connected to the pullup network. pin 4 is unconnected.
+* B7 pins 4 and 5 were swapped, 4 should connect to /HSYNC net.
+
+
 # Plan/Progress
 
-This project is in very early stages. I have been working on this board on and off as other projects in my life come and go. If you have interest in this project, such as contributing information about the board, furthering the project, or whatever else, feel free to submit a PR or reach out.
+I have been working on this board on and off as other projects in my life come and go. If you have interest in this project, such as contributing information about the board, furthering the project, or whatever else, feel free to submit a PR or reach out.
 
 ## Roadmap
 
@@ -38,28 +86,7 @@ Below is the roadmap to see this project to completion, based on my guess of how
 extra to do:
 replace "/" prefixes representing overbar on net labels with KiCad-friendly "~"
 
-## Fixed Schematic Errata
-below is my complete list of errata I found while working on this project, for either or both of the new 16-page schematics in the doc folder.
-These errors were found by treating the PCB scan's traces as definitive and checking first for redrawing translation mistakes on my end, then if ambiguity remained referencing the original 1 page Atari schematic.
 
-* H1C pins 9 and 10 are switched, 9 should be connected to vreset (original atari schematic is correct)
-* C5 pin mapping should be: 7-A,1-B,2-C,6-D (noted by lakeside arcade)
-* G1B pins 5 and 6 are switched, 6 should be /HVID and 5 should be /VVID (original atari schematic is correct)
-* C1D PINS 12 and 13 are switched, 12 should be ATTRACT and 13 should be SC (original atari schematic is correct)
-* Global net label for VPOS256 was missing between pins 15 of A3 and pin 5 of E2B on sheet "VBALLCNTR" (original schematic showed this connection)
-* Connection for net "VPOS16" was missing between A3 pin 14 and C3 pin 2 on sheet "VBALLCNTR"(original schematic showed this connection)
-* Connection for net "VPOS32" was missing between A3 pin 13 and C3 pin 4 on sheet "VBALLCNTR" (original schematic showed this connection)
-* Renamed net on "SOUND" between C2A pin 6 and C3A pin 1 as "HIT SOUND" from "HIT SOUND EN". removed net label "HIT SOUND" from pin 3 of C3A. this was done to enforce like nets
-* A2A was erroneously labeled as H2A on sheet "VBALLCTRL" on the 2007 revision of the schematic.
-* some pin mappings between A3 and B3 were incorrect. pins 1 should connect together to +3v, and A3 pin 10 connect with B3 pin 7 to +5V
-* F5A pins 2 and 3 are switched, pin 2 should be "R" and 3 should be the "MISSED" net (original schematic showed this connection)
-* Added global net label "R" between H3B pin 8 and H4B pin 5 (original schematic showed this connection)
-* Added global net label "L" between H3B pin 8 and H4D pin 13 (original schematic showed this connection)
-* Renamed net "CLK" as "CLOCK" to clarify they are the same net
-* Renamed nets "V RESET", "H RESET", "/V RESET", "/H RESET" to same without spaces for DRC consistency.
-* on Paddle2 Pins 8,11 on A8 were mismapped to A7 pins 4,5. A8 pin 8 maps to A7 pin 5, relabeled as C2, A8p11 maps to A7p4 and relabeled as D2. the original schematic is correct but it is hard to read.
-* on Paddle1 pins 9,10, and 12 of A7 were mismapped to pins 9,12+1,and 8 respectively. they have been corrected to match the original schematic
-* G5A had pin 1 and 2 connections and net labels swapped for pins 1 and 2, 1 should be "4V" and "2" should be "VBLANKING" 
 
 ## Future Plans
 

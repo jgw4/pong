@@ -6553,7 +6553,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 95.25 69.596 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6632,7 +6632,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+5V"
 			(at 64.7699 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
