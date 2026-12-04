@@ -61,6 +61,8 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * E7 pins 1 and 4 are not connected. only pin 1 is connected to the pullup network. pin 4 is unconnected.
 * B7 pins 4 and 5 were swapped, 4 should connect to /HSYNC net.
 * The 8000UF capacitor was not marked as polarized. this has been corrected
+* Transistors were either mislabeled or not appropriate for board. should be 2N3904 and 2N3906 transistors
+* Q1 symbol mas mirrored, pins mislabeled. pin 1= emitter
 
 
 # Plan/Progress

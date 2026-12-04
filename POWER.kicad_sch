@@ -11765,7 +11765,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-3"
+		(property "Footprint" "pong:pong_TO-3"
 			(at 57.15 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -12284,7 +12284,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Axial_L22.0mm_D10.5mm_P27.50mm_Horizontal"
+		(property "Footprint" "Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P12.50mm_Horizontal"
 			(at 78.4352 58.42 0)
 			(hide yes)
 			(show_name no)
