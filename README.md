@@ -67,6 +67,11 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 
 I have been working on this board on and off as other projects in my life come and go. If you have interest in this project, such as contributing information about the board, furthering the project, or whatever else, feel free to submit a PR or reach out.
 
+## Front of Board Progress
+![progress front](./img/progressfront.png)
+
+## Back of Board Progress
+![progress back](./img/progressback.png)
 ## Roadmap
 
 Below is the roadmap to see this project to completion, based on my guess of how things will proceed:
