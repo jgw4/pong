@@ -3092,6 +3092,194 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "D_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_1_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -6707,7 +6895,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 106.68 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6823,7 +7011,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 191.77 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -6939,7 +7127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -7397,7 +7585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 125.73 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7777,7 +7965,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 63.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7893,7 +8081,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 92.71 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7978,6 +8166,7 @@
 		)
 	)
 	(symbol
+		(lib_name "D_1")
 		(lib_id "Device:D")
 		(at 113.03 123.19 270)
 		(unit 1)
@@ -8372,7 +8561,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 191.77 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8750,7 +8939,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 54.61 127 0)
 			(hide yes)
 			(show_name no)
@@ -9476,7 +9665,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 234.95 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9831,7 +10020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-8"
 			(at 158.75 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10007,7 +10196,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 158.75 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -10201,7 +10390,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 215.9 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10399,7 +10588,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 25.4 127 0)
 			(hide yes)
 			(show_name no)
@@ -10834,7 +11023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 128.27 144.78 0)
 			(hide yes)
 			(show_name no)

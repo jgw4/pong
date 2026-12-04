@@ -24,7 +24,9 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 
 ## Additional Features
 
-* WIP: optional soldermask and silkscreen layers for ease of assembly and protection.
+* Includes period accurate DIP solderpads, including skinny and fat for solder trace clearance
+* Optional soldermask and silkscreen layers for ease of assembly and protection.
+* EBOM for ease of sourcing parts
 
 # Fixed Schematic Errata
 Below is my complete list of errata I found while working on this project, for either or both of dan Boris' 16-page schematics in the doc folder.
@@ -58,6 +60,7 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * added E7 pins 10 and 13 to the pullup net. this was not on any schematic but was present on the traces.
 * E7 pins 1 and 4 are not connected. only pin 1 is connected to the pullup network. pin 4 is unconnected.
 * B7 pins 4 and 5 were swapped, 4 should connect to /HSYNC net.
+* The 8000UF capacitor was not marked as polarized. this has been corrected
 
 
 # Plan/Progress

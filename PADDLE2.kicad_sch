@@ -4344,16 +4344,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 20.32) (xy 73.66 20.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b4976a2-8999-4d5e-92ae-9aee7fa23432")
-	)
-	(wire
-		(pts
 			(xy 111.76 34.29) (xy 110.49 34.29)
 		)
 		(stroke
@@ -5218,7 +5208,7 @@
 	)
 	(global_label "18"
 		(shape input)
-		(at 71.12 20.32 90)
+		(at 73.66 20.32 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5228,7 +5218,7 @@
 		)
 		(uuid "eb714d38-0a20-4858-88a5-eb941ab718f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.12 14.9158 90)
+			(at 73.66 14.9158 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5670,7 +5660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 115.57 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -6203,7 +6193,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 241.3 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6313,7 +6303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 154.94 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -6429,7 +6419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 124.46 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -6545,7 +6535,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 115.57 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6741,7 +6731,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 45.72 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -7015,7 +7005,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 182.88 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7197,7 +7187,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 72.39 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7313,7 +7303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 154.94 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7781,7 +7771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-8"
 			(at 73.66 81.28 0)
 			(hide yes)
 			(show_name no)

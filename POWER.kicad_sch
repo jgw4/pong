@@ -4302,6 +4302,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_US"
 			(pin_numbers
 				(hide yes)
@@ -6203,6 +6380,12 @@
 		(uuid "99bf8480-8e5d-4f37-845e-ae8abc852ac3")
 	)
 	(junction
+		(at 135.89 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9be0f833-4f13-4772-995a-90165be82d80")
+	)
+	(junction
 		(at 40.64 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7060,6 +7243,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 127) (xy 135.89 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85223cbe-210b-46bc-8640-25d3239fbc53")
+	)
+	(wire
+		(pts
 			(xy 93.98 121.92) (xy 72.39 121.92)
 		)
 		(stroke
@@ -7240,7 +7433,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 127) (xy 157.48 127)
+			(xy 115.57 127) (xy 135.89 127)
 		)
 		(stroke
 			(width 0)
@@ -7257,6 +7450,16 @@
 			(type default)
 		)
 		(uuid "b1eb4e25-01a9-4391-8cec-7e9af200a133")
+	)
+	(wire
+		(pts
+			(xy 135.89 127) (xy 157.48 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6088da4-0ea3-41b8-96a6-fd3253984a9e")
 	)
 	(wire
 		(pts
@@ -8206,7 +8409,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 157.48 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8403,7 +8606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 173.99 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8485,7 +8688,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 149.86 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8567,7 +8770,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 185.42 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -8649,7 +8852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 157.48 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8846,7 +9049,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 161.29 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8928,7 +9131,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 161.29 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9010,7 +9213,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 200.66 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -9128,7 +9331,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 222.25 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9324,7 +9527,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 149.86 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9406,7 +9609,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 72.39 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -9524,7 +9727,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 179.07 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -9894,7 +10097,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Polarized")
 		(at 40.64 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -9906,7 +10109,7 @@
 		(fields_autoplaced yes)
 		(uuid "719cee56-bbb5-40f6-8c03-bc1aae224d61")
 		(property "Reference" "C4"
-			(at 44.45 53.3399 0)
+			(at 44.45 52.4509 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9916,8 +10119,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "8000UF 15V"
-			(at 44.45 55.8799 0)
+		(property "Value" "8000UF"
+			(at 44.45 54.9909 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9927,7 +10130,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Axial_L22.0mm_D10.5mm_P27.50mm_Horizontal"
+		(property "Footprint" "pong:pong_CP_Radial_P500mils_8000UF"
 			(at 41.6052 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9949,7 +10152,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor"
 			(at 40.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10166,7 +10369,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 173.99 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10428,7 +10631,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 31.75 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10546,7 +10749,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -10664,7 +10867,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 238.76 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10782,7 +10985,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 54.61 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11058,7 +11261,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 240.03 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11176,7 +11379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 260.35 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11374,7 +11577,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 67.31 142.875 0)
 			(hide yes)
 			(show_name no)
@@ -11648,7 +11851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 222.25 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11766,7 +11969,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 93.98 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -11884,7 +12087,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 93.98 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12163,7 +12366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 209.55 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12245,7 +12448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 135.89 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12363,7 +12566,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 196.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12524,7 +12727,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 200.66 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12642,7 +12845,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 48.26 142.875 0)
 			(hide yes)
 			(show_name no)
@@ -12754,7 +12957,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 115.57 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12872,7 +13075,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 115.57 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12990,7 +13193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 72.39 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13108,7 +13311,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 196.85 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -13348,7 +13551,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 259.08 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13466,7 +13669,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 179.07 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13584,7 +13787,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 54.61 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13702,7 +13905,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 31.75 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13820,7 +14023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 135.89 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13938,7 +14141,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 185.42 45.72 0)
 			(hide yes)
 			(show_name no)

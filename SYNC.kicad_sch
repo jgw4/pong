@@ -4104,16 +4104,6 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 109.22) (xy 165.1 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b43d535-b1f7-43e0-89fd-9119fc373046")
-	)
-	(wire
-		(pts
 			(xy 63.5 121.92) (xy 63.5 135.89)
 		)
 		(stroke
@@ -4221,16 +4211,6 @@
 			(type default)
 		)
 		(uuid "697eb997-48ff-4858-a22d-774a1597db03")
-	)
-	(wire
-		(pts
-			(xy 154.94 100.33) (xy 165.1 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6aec0809-411d-481d-a5a1-1286a20f2e25")
 	)
 	(wire
 		(pts
@@ -4371,16 +4351,6 @@
 			(type default)
 		)
 		(uuid "c867221c-b81e-461a-902a-a3928a51ae9d")
-	)
-	(wire
-		(pts
-			(xy 154.94 91.44) (xy 165.1 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c86a7113-4582-40bf-89cb-17587d4a892c")
 	)
 	(wire
 		(pts
@@ -4646,7 +4616,7 @@
 	)
 	(global_label "SYNC"
 		(shape input)
-		(at 154.94 100.33 180)
+		(at 165.1 100.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4656,7 +4626,7 @@
 		)
 		(uuid "5d1d9f79-89f8-4836-8604-8689722decea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 147.0562 100.33 0)
+			(at 157.2162 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4766,7 +4736,7 @@
 	)
 	(global_label "SCORE"
 		(shape input)
-		(at 154.94 109.22 180)
+		(at 165.1 109.22 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4776,7 +4746,7 @@
 		)
 		(uuid "9b8f48ad-ca74-468c-a346-84bd051856a1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 145.7258 109.22 0)
+			(at 155.8858 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5030,7 +5000,7 @@
 	)
 	(global_label "VIDEO"
 		(shape input)
-		(at 154.94 91.44 180)
+		(at 165.1 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5040,7 +5010,7 @@
 		)
 		(uuid "eb80f25e-bba4-484a-9f18-4596cc16123d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.5119 91.44 0)
+			(at 156.6719 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5204,7 +5174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 162.56 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5398,7 +5368,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 85.09 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -5594,7 +5564,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 59.69 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -5710,7 +5680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 90.17 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -5982,7 +5952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 200.66 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6176,7 +6146,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P10.00mm_Horizontal"
 			(at 193.04 108.2548 0)
 			(hide yes)
 			(show_name no)
@@ -6256,7 +6226,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 233.68 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6450,7 +6420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 54.61 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -6800,7 +6770,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 111.76 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7074,7 +7044,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 90.17 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7268,7 +7238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 107.95 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7384,7 +7354,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 54.61 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7580,7 +7550,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 64.77 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7852,7 +7822,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pong:pong_DIP-14_W7.62mm_Socket_LongPads"
+		(property "Footprint" "pong:pong_DIP-14"
 			(at 54.61 115.57 0)
 			(hide yes)
 			(show_name no)
