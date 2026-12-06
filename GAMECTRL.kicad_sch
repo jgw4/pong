@@ -6680,6 +6680,30 @@
 			)
 		)
 	)
+	(global_label "SRST"
+		(shape input)
+		(at 12.7 133.35 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "528cbb56-b49a-47fe-85d1-f5363f89ef81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 3.7277 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "10"
 		(shape input)
 		(at 41.91 152.4 180)
@@ -7150,7 +7174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 101.854 96.774 90)
 			(hide yes)
 			(show_name no)
@@ -9999,7 +10023,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 237.0933 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10116,7 +10140,7 @@
 				)
 			)
 		)
-		(property "Value" "330k"
+		(property "Value" "330K"
 			(at 134.62 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10126,7 +10150,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 134.366 140.716 90)
 			(hide yes)
 			(show_name no)
@@ -10286,7 +10310,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 70.104 96.266 90)
 			(hide yes)
 			(show_name no)
@@ -10355,7 +10379,7 @@
 				)
 			)
 		)
-		(property "Value" "NE555P"
+		(property "Value" "555"
 			(at 166.37 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,7 +10877,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 87.884 119.126 90)
 			(hide yes)
 			(show_name no)
@@ -11211,7 +11235,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 104.394 110.236 90)
 			(hide yes)
 			(show_name no)
@@ -11562,7 +11586,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 87.376 79.756 90)
 			(hide yes)
 			(show_name no)

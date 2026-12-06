@@ -6113,7 +6113,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 129.1433 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7004,7 +7004,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 129.1433 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7817,7 +7817,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 139.7 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7934,7 +7934,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 129.1433 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)

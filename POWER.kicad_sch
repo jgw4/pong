@@ -8841,7 +8841,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 163.83 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9202,7 +9202,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 207.01 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9598,7 +9598,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 78.74 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9716,7 +9716,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 185.42 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10620,7 +10620,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 38.1 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10856,7 +10856,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 245.11 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11368,7 +11368,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 266.7 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11495,7 +11495,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 84.074 39.624 90)
 			(hide yes)
 			(show_name no)
@@ -12437,7 +12437,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 142.24 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12716,7 +12716,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 207.01 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12946,7 +12946,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 121.92 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13540,7 +13540,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 265.43 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13894,7 +13894,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 38.1 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)

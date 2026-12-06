@@ -2784,7 +2784,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 212.9633 -175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3017,7 +3017,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 228.6 -58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3133,7 +3133,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 454.66 -396.24 0)
 			(show_name no)
 			(do_not_autoplace no)

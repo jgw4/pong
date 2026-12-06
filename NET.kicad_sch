@@ -2017,6 +2017,16 @@
 	)
 	(wire
 		(pts
+			(xy 106.68 91.44) (xy 86.36 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "042c9d89-3b6f-4e13-ae15-0354bb479816")
+	)
+	(wire
+		(pts
 			(xy 130.81 104.14) (xy 142.24 104.14)
 		)
 		(stroke
@@ -2024,16 +2034,6 @@
 			(type default)
 		)
 		(uuid "0c7f8b99-f5b3-4008-86b9-dbf0994c1678")
-	)
-	(wire
-		(pts
-			(xy 115.57 101.6) (xy 115.57 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1158928e-5675-457c-bfd8-acfd5cc532cf")
 	)
 	(wire
 		(pts
@@ -2047,23 +2047,53 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 91.44) (xy 86.36 91.44)
+			(xy 101.6 106.68) (xy 104.14 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4139dbf1-6846-443a-ae24-d5cdd015c474")
+		(uuid "3620e671-2924-4af8-9d07-c58b5baf159d")
 	)
 	(wire
 		(pts
-			(xy 101.6 106.68) (xy 115.57 106.68)
+			(xy 106.68 106.68) (xy 106.68 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bfa33cbb-c60e-46fb-a1db-0bbf808c4b96")
+		(uuid "453ccf22-9131-41a2-90d8-a80ddd053b20")
+	)
+	(wire
+		(pts
+			(xy 115.57 106.68) (xy 106.68 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74cecd70-48a2-4b2a-a517-a47f81cfd91a")
+	)
+	(wire
+		(pts
+			(xy 104.14 106.68) (xy 104.14 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82df540e-f104-4138-bda4-9ad0802d1f8b")
+	)
+	(wire
+		(pts
+			(xy 104.14 101.6) (xy 115.57 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98158238-f138-40e6-b55b-a0726568466f")
 	)
 	(global_label "CLOCK"
 		(shape input)
@@ -2527,7 +2557,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 93.98 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)

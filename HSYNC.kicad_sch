@@ -4734,6 +4734,30 @@
 			)
 		)
 	)
+	(global_label "256H"
+		(shape input)
+		(at 203.2 110.49 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b8a2f504-d9bc-4c83-9e9b-5b4207ba1536")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.2 119.7647 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "CLOCK"
 		(shape input)
 		(at 120.65 177.8 0)
@@ -5003,7 +5027,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 218.44 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5521,7 +5545,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 26.416 147.066 90)
 			(hide yes)
 			(show_name no)
@@ -5852,7 +5876,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 113.03 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6136,7 +6160,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 98.806 147.066 90)
 			(hide yes)
 			(show_name no)
@@ -6712,7 +6736,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 198.9933 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)

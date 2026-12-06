@@ -5342,7 +5342,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 74.676 37.084 90)
 			(hide yes)
 			(show_name no)
@@ -6720,7 +6720,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 47.8633 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7655,7 +7655,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3296Y_Vertical"
+		(property "Footprint" "pong:pong_pot"
 			(at 45.72 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7761,7 +7761,7 @@
 				)
 			)
 		)
-		(property "Value" "NE555P"
+		(property "Value" "555"
 			(at 86.36 53.2698 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8027,7 +8027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 46.736 48.514 90)
 			(hide yes)
 			(show_name no)

@@ -4335,7 +4335,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 156.21) (xy 154.94 156.21)
+			(xy 148.59 156.21) (xy 154.94 156.21)
 		)
 		(stroke
 			(width 0)
@@ -4355,7 +4355,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 167.64) (xy 146.05 167.64)
+			(xy 139.7 167.64) (xy 148.59 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4515,7 +4515,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 167.64) (xy 146.05 156.21)
+			(xy 148.59 167.64) (xy 148.59 156.21)
 		)
 		(stroke
 			(width 0)
@@ -4753,9 +4753,9 @@
 			)
 		)
 	)
-	(global_label "Bb"
+	(global_label "Ba"
 		(shape input)
-		(at 146.05 167.64 0)
+		(at 148.59 167.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4765,7 +4765,7 @@
 		)
 		(uuid "3846bff6-14d3-498d-9a9f-136e44225eb7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.4542 167.64 0)
+			(at 153.9942 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5314,7 +5314,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 97.3933 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +5741,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 190.5 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5973,7 +5973,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 219.71 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)

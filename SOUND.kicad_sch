@@ -4088,7 +4088,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74107"
 			(at 68.58 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4320,7 +4320,7 @@
 				)
 			)
 		)
-		(property "Value" "NE555P"
+		(property "Value" "555"
 			(at 78.74 144.7098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4613,7 +4613,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74LS74"
+		(property "Value" "7474"
 			(at 69.4533 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4824,7 +4824,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "pong:R_Axial_P400mils"
 			(at 45.466 133.604 90)
 			(hide yes)
 			(show_name no)
