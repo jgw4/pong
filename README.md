@@ -7,7 +7,7 @@ I am aware of a few errors in every available version of the schematic. This pro
 The hope is that this can serve as:
 1) a teaching tool for others who want to learn TTL logic
 2) a diagnostic tool for those with existing pong boards
-3) hobbyists that maybe want to create or modify the original board for themselves
+3) a source document for hobbyists that maybe want to create or modify the original board for themselves
 4) a source for history and/or preservationist-minded people to appreciate the pong board digitally within a modern EDA, as PONG is considered a historically significant video game, and an impressive example of analog computing. With PONG games becoming rarer, older, and more in disrepair with each passing year, knowledge and information about the boards tend to become lost.
 
 There are a few very useful documentation pieces out there, such as a 106-page dissection of the game by Dr. Hugo R. Holden, which I have mirrored within /doc/ in this repository.
@@ -19,6 +19,9 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 * Dimensions: 15550x8660 mils excluding edge connector
 * Mounting hole dimensions: 15000x8000 mils (best estimate from scan)
 * DIP socket spacing: 1350x850 mils
+* DIP solderpad dimensions
+    * fat - 70mil wide x125 mil tall, 30mil hole
+    * skinny - 50 mil wide, x125 mil tall
 * Closest Board Font: Routed Gothic
 * Edge connector:.156" pitch 22 position, both sides
 
@@ -27,6 +30,11 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 * Includes period accurate DIP solderpads, including skinny and fat for solder trace clearance
 * Optional soldermask and silkscreen layers for ease of assembly and protection.
 * EBOM for ease of sourcing parts
+
+# Using the .kicad_pcb file
+
+The pcb file relies on the "Routed Gothic" ttf. please install before using
+the tracks are partially created with the plugin "round tracks".
 
 # Fixed Schematic Errata
 Below is my complete list of errata I found while working on this project, for either or both of dan Boris' 16-page schematics in the doc folder.
@@ -63,6 +71,11 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * The 8000UF capacitor was not marked as polarized. this has been corrected
 * Transistors were either mislabeled or not appropriate for board. should be 2N3904 and 2N3906 transistors
 * Q1 symbol mas mirrored, pins mislabeled. pin 1= emitter
+* G3 pins 4 and 5 were swapped, 4 should go to pin 6 of F3
+* HBALLCTRL net label between H4Bpin6 and H4C pin 9 was erroneously labeled "Bb", should be "Ba"
+* "H5" pins 4 and 5 were swapped, H5p5 should connect to G5p6
+* Added missing "SRST" net label on "SCORECNTR" by pin 13
+* E4p10 removed "COMP SYNC" net label and connected the sum resistor R5 directly to the pin
 
 
 # Plan/Progress
