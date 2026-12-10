@@ -271,7 +271,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "E"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -711,7 +711,7 @@
         "uuid": "6c55baa6-be38-444e-ac95-9cecf812b759"
       }
     ],
-    "used_designators": "T1,#PWR21,#PWR23,#PWR29,#PWR46,#PWR151,#PWR186,#PWR188,#PWR192-203,SW2,J1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

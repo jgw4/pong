@@ -6,7 +6,13 @@
 	(paper "A")
 	(title_block
 		(title "PONG")
-		(company "Atari")
+		(date "2026-12-10")
+		(rev "E")
+		(company "ATARI(R), Inc.")
+		(comment 1 "REVISED: @JGW4 - 2026")
+		(comment 2 "REDRAWN: DAN BORIS - 2006/2007")
+		(comment 3 "ORIGINAL DESIGNER: ALLAN ALCORN-1972")
+		(comment 4 "SCORE DISPLAY - PLAYER 1")
 	)
 	(lib_symbols
 		(symbol "74xx:7402"
