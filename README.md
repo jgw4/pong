@@ -1,10 +1,11 @@
 # About This Project
 
-This repository contains an in-progress reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1972. A series of schematics is being created natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. This schematic will be used to help build a pcb file, which is ultimately intended to closely replicate the original Pong revision E circuit board, ideally as a 1:1 replacement in both appearance and function.
+This repository contains an in-progress 1:1 reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1972, in both appearance and function. This board board is accurate to the trace, of the original board, preserving all "mistakes" found on the original board that affect gameplay. 
 
-I am aware of a few errors in every available version of the schematic. This project is attempting to correct every known error and present for the first time a complete "error-free" schematic, as far as parity with the actual PCBs are concerned.
+A series of schematics is being created natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. This schematic will ultimately be reconciled against a trace-by-trace rebuild of the board from a scanned desoldered board, with the board traces being treated as the definitive connection. Many errors in the contemporary schematics were discovered using this method, and the full list is described below in the [Errata Section](#fixed-schematic-errata).
 
-The hope is that this can serve as:
+
+My hope is that this can serve as:
 1) a teaching tool for others who want to learn TTL logic
 2) a diagnostic tool for those with existing pong boards
 3) a source document for hobbyists that maybe want to create or modify the original board for themselves
@@ -31,10 +32,43 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 * Optional soldermask and silkscreen layers for ease of assembly and protection.
 * EBOM for ease of sourcing parts
 
-# Using the .kicad_pcb file
+# Modifying/ Manufacturing with the PCB file
 
 The pcb file relies on the "Routed Gothic" ttf. please install before using
 the tracks are partially created with the plugin "round tracks".
+
+If you are so inclined to manufacture this PCB for yourself, there are a few things you should consider:
+
+* For max historical accuracy, refrain from sending the silkscreen or soldermask files to the manufacturer. The original boards can appear green, but I think that was actually the bare board material color most used at the time. Modern boards are often beige/ off-white before the soldermask is applied. You could modify the board to apply a soldermask to all traces and graphics to mimic the original color scheme but I am not sure how that will turn out in practice.
+* the silkscreen layer I have created in this file was meant to mimic the lettering and symbol styles seen on similar computer boards of the era. I understand however many may find it against the spirit of pong modding to apply a soldermask since it makes it much harder to solder to traces. however if you are looking for a cycle-accurate, long-lasting reproduction I would reccomend the soldermask and silkscreen too, if you are a newbie.
+* there are some open questions in regards to what appropriate substitutions can be made regarding TTL chips on the board. Pong was built with quite a bit more sensitivity than usual to cycle timings than other systems. I am nowhere near an authority on this, but chatGPT tells me some are ok and some are not. Dr Hugo Holden mentions specifically in his paper than an NE555N NMOS timer must be used, and not a CMOS 555, to make this work correctly.
+
+## Tier 1 — Buy confidently as substitutes
+
+* 74LS00
+* 74LS02
+* 74LS04
+* 74LS10
+* 74LS20
+* 74LS27
+* 74LS30
+* 74LS74
+* 74LS86
+* 74LS153
+* 74LS48
+
+## Tier 2 — Good candidates, but validate in the circuit
+
+* 74LS25
+* 74LS83A
+* 74LS90
+* 74LS93
+* 74LS161
+* 74LS107A
+
+## Tier 3 — Retain the original device type
+
+* NE555N
 
 # Fixed Schematic Errata
 Below is my complete list of errata I found while working on this project, for either or both of dan Boris' 16-page schematics in the doc folder.
@@ -76,6 +110,8 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * "H5" pins 4 and 5 were swapped, H5p5 should connect to G5p6
 * Added missing "SRST" net label on "SCORECNTR" by pin 13
 * E4p10 removed "COMP SYNC" net label and connected the sum resistor R5 directly to the pin
+* Placed a "STOP G" net label between pin 3 of B2 and pin 9 of E4
+* Renamed net "HBLANK" to "HBLANKING" to enforce like nets for DRC
 
 
 # Plan/Progress
@@ -95,8 +131,8 @@ Below is the roadmap to see this project to completion, based on my guess of how
 2. PCB Border and component layout - 85% Complete (ICs fully placed, still R C and D left)
 3. Initial tracerouting front - 75% Complete
 4. Initial tracerouting back - 75% Complete
-5. Initial DRC check - 0% Complete
-6. Second Schematic editing pass - 0% Complete
+5. Initial DRC check - 100% Complete
+6. Second Schematic editing pass - 75% Complete
 7. Second DRC check - 0% Complete
 8. Dimensional checks (mils grid compliance, edge connector sizing, H/V alignment of vias) - 0% Completed
 9. DIP Solderpad resizing/matching to reference - 0% complete
@@ -114,3 +150,5 @@ replace "/" prefixes representing overbar on net labels with KiCad-friendly "~"
 ## Future Plans
 
 Stay tuned for future info on "pongprobe", a diagnostic tool I would like to design that plugs into the edge connector of the pong board and provides diagnostic information to the user about faults on the board, to make troubleshooting easier.
+
+I would also like to create "pong2", a modernized version of PONG that utilizes the newer, power efficient ttls and perhaps less of them in a smaller package, while correcting all the errors.
