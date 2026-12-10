@@ -76,7 +76,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|380096226|-58374148|02e69047-ec80-46ef-a152-2cbfa45aabab|d7e96ea0-e20b-48cc-899b-c126fa96764f",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -706,7 +711,7 @@
         "uuid": "6c55baa6-be38-444e-ac95-9cecf812b759"
       }
     ],
-    "used_designators": "#PWR186,#PWR188,#PWR195-196,#PWR198-203",
+    "used_designators": "T1,#PWR21,#PWR23,#PWR29,#PWR46,#PWR151,#PWR186,#PWR188,#PWR192-203,SW2,J1",
     "variants": []
   },
   "sheets": [
@@ -777,6 +782,10 @@
     [
       "5b167edd-bd23-45e2-aa73-9f69e0f47c29",
       "POWER"
+    ],
+    [
+      "438ae28b-087a-4ae8-b470-4e55158f0787",
+      "WIREHARNESS"
     ]
   ],
   "text_variables": {},

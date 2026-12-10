@@ -5077,30 +5077,6 @@
 		)
 		(uuid "ff6eefb4-8534-4b4c-8e34-3f0c0925790f")
 	)
-	(global_label "SCORE2_10"
-		(shape input)
-		(at 134.62 182.88 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0c3c1e4a-4363-40a2-87fc-983564f27c8a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 148.4303 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "L"
 		(shape input)
 		(at 25.4 92.71 180)
@@ -5125,7 +5101,7 @@
 			)
 		)
 	)
-	(global_label "/STOPG2"
+	(global_label "~{STOPG2}"
 		(shape input)
 		(at 161.29 134.62 0)
 		(fields_autoplaced yes)
@@ -5245,7 +5221,7 @@
 			)
 		)
 	)
-	(global_label "{slash}ATTRACT"
+	(global_label "~{ATTRACT}"
 		(shape input)
 		(at 137.16 41.91 180)
 		(fields_autoplaced yes)
@@ -5341,7 +5317,7 @@
 			)
 		)
 	)
-	(global_label "{slash}MISS"
+	(global_label "~{MISS}"
 		(shape input)
 		(at 100.33 36.83 270)
 		(fields_autoplaced yes)
@@ -5389,7 +5365,31 @@
 			)
 		)
 	)
-	(global_label "/SCORE2_10"
+	(global_label "SCORE2_10"
+		(shape input)
+		(at 135.89 182.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84aa8be4-6c3d-4a27-a992-7a06fc99efee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.7003 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "~{SCORE2_10}"
 		(shape input)
 		(at 134.62 187.96 0)
 		(fields_autoplaced yes)
@@ -5437,7 +5437,7 @@
 			)
 		)
 	)
-	(global_label "{slash}SRST"
+	(global_label "~{SRST}"
 		(shape input)
 		(at 130.81 194.31 270)
 		(fields_autoplaced yes)
@@ -5461,7 +5461,7 @@
 			)
 		)
 	)
-	(global_label "{slash}HVID"
+	(global_label "~{HVID}"
 		(shape input)
 		(at 27.94 26.67 180)
 		(fields_autoplaced yes)
@@ -5485,7 +5485,7 @@
 			)
 		)
 	)
-	(global_label "{slash}SRST"
+	(global_label "~{SRST}"
 		(shape input)
 		(at 128.27 123.19 0)
 		(fields_autoplaced yes)
@@ -5533,7 +5533,7 @@
 			)
 		)
 	)
-	(global_label "{slash}STOPG1"
+	(global_label "~{STOPG1}"
 		(shape input)
 		(at 161.29 59.69 0)
 		(fields_autoplaced yes)
@@ -5701,7 +5701,7 @@
 			)
 		)
 	)
-	(global_label "{slash}SCORE1_10"
+	(global_label "~{SCORE1_10}"
 		(shape input)
 		(at 135.89 113.03 0)
 		(fields_autoplaced yes)

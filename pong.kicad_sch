@@ -2785,6 +2785,52 @@
 		)
 	)
 	(sheet
+		(at 50.8 364.49)
+		(size 100.33 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "438ae28b-087a-4ae8-b470-4e55158f0787")
+		(property "Sheetname" "WIREHARNESS"
+			(at 50.8 363.7784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "WIREHARNESSkicad_sch.kicad_sch"
+			(at 50.8 414.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pong"
+				(path "/6c55baa6-be38-444e-ac95-9cecf812b759"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 393.7 292.1)
 		(size 101.6 63.5)
 		(exclude_from_sim no)

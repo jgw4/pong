@@ -3650,7 +3650,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 161.29) (xy 119.38 161.29)
+			(xy 113.03 156.21) (xy 119.38 156.21)
 		)
 		(stroke
 			(width 0)
@@ -3680,7 +3680,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 148.59) (xy 119.38 161.29)
+			(xy 119.38 156.21) (xy 119.38 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4342,7 +4342,7 @@
 	)
 	(global_label "16V"
 		(shape input)
-		(at 87.63 161.29 180)
+		(at 87.63 156.21 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4352,7 +4352,7 @@
 		)
 		(uuid "7af5be58-13d7-4987-9d4b-5e7c85266ad9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 81.1372 161.29 0)
+			(at 81.1372 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5400,7 +5400,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 100.33 151.13 0)
+		(at 100.33 146.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5411,7 +5411,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f23762a-95db-4c82-bdba-86e876312b63")
 		(property "Reference" "#PWR0118"
-			(at 100.33 154.94 0)
+			(at 100.33 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5422,7 +5422,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 100.33 146.05 0)
+			(at 100.33 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5432,7 +5432,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 151.13 0)
+			(at 100.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5443,7 +5443,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 151.13 0)
+			(at 100.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5454,7 +5454,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 100.33 151.13 0)
+			(at 100.33 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5634,7 +5634,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 100.33 171.45 0)
+		(at 100.33 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5644,7 +5644,7 @@
 		(dnp no)
 		(uuid "824bd87f-6a4b-4c74-9726-f061a2f4c818")
 		(property "Reference" "#PWR0119"
-			(at 100.33 177.8 0)
+			(at 100.33 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5655,7 +5655,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 103.124 170.434 90)
+			(at 103.124 165.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5666,7 +5666,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 171.45 0)
+			(at 100.33 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5677,7 +5677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 171.45 0)
+			(at 100.33 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5688,7 +5688,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 100.33 171.45 0)
+			(at 100.33 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6490,7 +6490,7 @@
 	)
 	(symbol
 		(lib_id "74xx_IEEE:7404")
-		(at 100.33 161.29 0)
+		(at 100.33 156.21 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6501,7 +6501,7 @@
 		(fields_autoplaced yes)
 		(uuid "a0ed3090-2db1-4968-be01-d21ff47969d7")
 		(property "Reference" "UE4"
-			(at 110.49 154.8698 0)
+			(at 110.49 149.7898 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6511,7 +6511,7 @@
 			)
 		)
 		(property "Value" "7404"
-			(at 110.49 157.4098 0)
+			(at 110.49 152.3298 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6521,7 +6521,7 @@
 			)
 		)
 		(property "Footprint" "pong:pong_DIP-14"
-			(at 100.33 161.29 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6532,7 +6532,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 161.29 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6543,7 +6543,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 100.33 161.29 0)
+			(at 100.33 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

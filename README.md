@@ -96,7 +96,6 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * on Paddle2 Pins 8,11 on A8 were mismapped to A7 pins 4,5. A8 pin 8 maps to A7 pin 5, relabeled as C2, A8p11 maps to A7p4 and relabeled as D2. the original schematic is correct but it is hard to read.
 * on Paddle1 pins 9,10, and 12 of A7 were mismapped to pins 9,12+1,and 8 respectively. they have been corrected to match the original schematic
 * G5A had pin 1 and 2 connections and net labels swapped for pins 1 and 2, 1 should be "4V" and "2" should be "VBLANKING" 
-* Added missing "CLOCK" net label after E7B pin 8 
 * Renamed G7 pin 10 net from "~HBLANK" to "/HBLANKING" to indicate like nets
 * In progress: reworked the depiction of the power network to be more clear. created pullup network "P/U" instead of the older style resistor symbol with arrow
 * Connected B5 pin 10 to the pullup network. original schematic showed this connection.
@@ -116,6 +115,12 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * E4p10 removed "COMP SYNC" net label and connected the sum resistor R5 directly to the pin
 * Placed a "STOP G" net label between pin 3 of B2 and pin 9 of E4
 * Renamed net "HBLANK" to "HBLANKING" to enforce like nets for DRC
+* net label between B9 pin 5 and ground was "19", should be "14"
+* pin 5 outs on A9 and B9 555 timers showed the capacitor as part of the "14" and "18" nets. in fact they are behind the resistors
+* B5 pin8 should be part of net "SERVE", not pin 9
+* B5 pin9 should be a part of net "/SERVE"
+* Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
+* Pin 3 or E7 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
 
 
 # Plan/Progress
@@ -132,14 +137,14 @@ I have been working on this board on and off as other projects in my life come a
 Below is the roadmap to see this project to completion, based on my guess of how things will proceed:
 
 1. Initial Schematic drawing - DONE
-2. PCB Border and component layout - 85% Complete (ICs fully placed, still R C and D left)
-3. Initial tracerouting front - 75% Complete
-4. Initial tracerouting back - 75% Complete
+2. PCB Border and component layout - 95% Complete (need mil size custom footprints)
+3. Initial tracerouting front - 100% Complete
+4. Initial tracerouting back - 100% Complete
 5. Initial DRC check - 100% Complete
-6. Second Schematic editing pass - 75% Complete
+6. Second Schematic editing pass - 95% Complete
 7. Second DRC check - 0% Complete
 8. Dimensional checks (mils grid compliance, edge connector sizing, H/V alignment of vias) - 0% Completed
-9. DIP Solderpad resizing/matching to reference - 0% complete
+9. DIP Solderpad resizing/matching to reference - 100% complete
 10. Trace path final sizing arcing, angling, corner squaring - 0% Complete
 11. Final DRC check - 0% Complete
 12. First prototype - 0% Complete
