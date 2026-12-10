@@ -8261,7 +8261,7 @@
 				)
 			)
 		)
-		(property "Value" ".1"
+		(property "Value" ".1UF"
 			(at 169.418 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8271,7 +8271,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Axial_L3.8mm_D2.6mm_P10.00mm_Horizontal"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 163.83 154.6352 0)
 			(hide yes)
 			(show_name no)
@@ -8677,7 +8677,7 @@
 				)
 			)
 		)
-		(property "Value" ".1"
+		(property "Value" ".1UF"
 			(at 82.55 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8687,7 +8687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Axial_L3.8mm_D2.6mm_P10.00mm_Horizontal"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 78.74 87.3252 0)
 			(hide yes)
 			(show_name no)
@@ -11244,7 +11244,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ".1"
+		(property "Value" ".1UF"
 			(at 83.82 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11255,7 +11255,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Axial_L3.8mm_D2.6mm_P10.00mm_Horizontal"
+		(property "Footprint" "pong:C_Disc_D16.0mm_W5.0mm_P350mils"
 			(at 80.9752 123.19 0)
 			(hide yes)
 			(show_name no)

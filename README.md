@@ -20,15 +20,19 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 * Dimensions: 15550x8660 mils excluding edge connector
 * Mounting hole dimensions: 15000x8000 mils (best estimate from scan)
 * DIP socket spacing: 1350x850 mils
-* DIP solderpad dimensions
-    * fat - 70mil wide x125 mil tall, 30mil hole
-    * skinny - 50 mil wide, x125 mil tall
 * Closest Board Font: Routed Gothic
 * Edge connector:.156" pitch 22 position, both sides
+
+## Components
+
+* Fun fact: this board was design to accept both axial Thruhole and radial chassis-mount 8000UF filter capacitors for the DC power supply. My assumption is this was done to source the cheapest one regardless of form factor. On the pcb file the Chassis mount is linked to the schematic while the Thruhole is placed as a board only file
 
 ## Additional Features
 
 * Includes period accurate DIP solderpads, including skinny and fat for solder trace clearance
+* DIP solderpad dimensions
+    * fat - 70mil wide x125 mil tall, 30mil hole
+    * skinny - 50 mil wide, x125 mil tall
 * Optional soldermask and silkscreen layers for ease of assembly and protection.
 * EBOM for ease of sourcing parts
 
