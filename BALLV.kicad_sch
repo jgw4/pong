@@ -4173,7 +4173,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74161"
+		(property "Value" "9316"
 			(at 116.4433 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +4764,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74161"
+		(property "Value" "9316"
 			(at 116.4433 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
