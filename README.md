@@ -1,8 +1,8 @@
 # About This Project
 
-This repository contains an in-progress 1:1 reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1972, in both appearance and function. This board board is accurate to the trace, of the original board, preserving all "mistakes" found on the original board that affect gameplay. 
+This repository contains an in-progress 1:1 reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1972, in both appearance and function. This replica board is accurate, to the trace, to the original board, preserving all "mistakes" found on the original board that affect gameplay. 
 
-A series of schematics is being created natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. This schematic will ultimately be reconciled against a trace-by-trace rebuild of the board from a scanned desoldered board, with the board traces being treated as the definitive connection. Many errors in the contemporary schematics were discovered using this method, and the full list is described below in the [Errata Section](#fixed-schematic-errata).
+A series of schematics exist natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. This schematic will ultimately be reconciled against a trace-by-trace rebuild of the board from a scanned desoldered board, with the board traces being treated as the definitive connection. Many errors in the contemporary schematics were discovered using this method, and the full list is described below in the [Errata Section](#fixed-schematic-errata).
 
 
 My hope is that this can serve as:
@@ -21,7 +21,7 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 * Mounting hole dimensions: 15000x8000 mils (best estimate from scan)
 * DIP socket spacing: 1350x850 mils
 * Closest Board Font: Routed Gothic
-* Edge connector:.156" pitch 22 position, both sides
+* Edge connector:156 mil pitch 22 position, both sides
 
 ## Components
 
@@ -38,16 +38,19 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 
 # Modifying/ Manufacturing with the PCB file
 
-The pcb file relies on the "Routed Gothic" ttf. please install before using
+## Modifying 
+The pcb file relies on the "Routed Gothic" ttf. please install before using.
 the tracks are partially created with the plugin "round tracks".
+
+## Manufacturing
 
 If you are so inclined to manufacture this PCB for yourself, there are a few things you should consider:
 
 * For max historical accuracy, refrain from sending the silkscreen or soldermask files to the manufacturer. The original boards can appear green, but I think that was actually the bare board material color most used at the time. Modern boards are often beige/ off-white before the soldermask is applied. You could modify the board to apply a soldermask to all traces and graphics to mimic the original color scheme but I am not sure how that will turn out in practice.
 * the silkscreen layer I have created in this file was meant to mimic the lettering and symbol styles seen on similar computer boards of the era. I understand however many may find it against the spirit of pong modding to apply a soldermask since it makes it much harder to solder to traces. however if you are looking for a cycle-accurate, long-lasting reproduction I would reccomend the soldermask and silkscreen too, if you are a newbie.
-* there are some open questions in regards to what appropriate substitutions can be made regarding TTL chips on the board. Pong was built with quite a bit more sensitivity than usual to cycle timings than other systems. I am nowhere near an authority on this, but chatGPT tells me some are ok and some are not. Dr Hugo Holden mentions specifically in his paper than an NE555N NMOS timer must be used, and not a CMOS 555, to make this work correctly.
+* there are some open questions in regards to what appropriate substitutions can be made regarding TTL chips on the board. Pong was built with quite a bit more sensitivity than usual to cycle timings than other systems. I am nowhere near an authority on this, but chatGPT tells me some are ok and some are not. Dr Hugo Holden mentions specifically in his paper than an NE555N NMOS timer must be used, and not a CMOS 555, to make this work correctly. below is what ChatGPT spit out:
 
-## Tier 1 — Buy confidently as substitutes
+## Tier 1 - Buy confidently as substitutes
 
 * 74LS00
 * 74LS02
@@ -61,7 +64,7 @@ If you are so inclined to manufacture this PCB for yourself, there are a few thi
 * 74LS153
 * 74LS48
 
-## Tier 2 — Good candidates, but validate in the circuit
+## Tier 2 - Good candidates, but validate in the circuit
 
 * 74LS25
 * 74LS83A
@@ -70,7 +73,7 @@ If you are so inclined to manufacture this PCB for yourself, there are a few thi
 * 74LS161
 * 74LS107A
 
-## Tier 3 — Retain the original device type
+## Tier 3 - Retain the original device type
 
 * NE555N
 
@@ -121,6 +124,7 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * B5 pin9 should be a part of net "/SERVE"
 * Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
 * Pin 3 or E7 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
+* made some general reduction in wires by increasing use of global net labels
 
 
 # Plan/Progress
@@ -132,29 +136,26 @@ I have been working on this board on and off as other projects in my life come a
 
 ## Back of Board Progress
 ![progress back](./img/progressback.png)
+
 ## Roadmap
 
 Below is the roadmap to see this project to completion, based on my guess of how things will proceed:
 
 1. Initial Schematic drawing - DONE
-2. PCB Border and component layout - 95% Complete (need mil size custom footprints)
+2. PCB Border and component layout - 100% Complete
 3. Initial tracerouting front - 100% Complete
 4. Initial tracerouting back - 100% Complete
 5. Initial DRC check - 100% Complete
-6. Second Schematic editing pass - 95% Complete
-7. Second DRC check - 0% Complete
+6. Second Schematic editing pass - 100% Complete
+7. Second DRC check - 100% Complete
 8. Dimensional checks (mils grid compliance, edge connector sizing, H/V alignment of vias) - 0% Completed
 9. DIP Solderpad resizing/matching to reference - 100% complete
-10. Trace path final sizing arcing, angling, corner squaring - 0% Complete
-11. Final DRC check - 0% Complete
-12. First prototype - 0% Complete
-13. ???
-14. Profit?
-
-extra to do:
-replace "/" prefixes representing overbar on net labels with KiCad-friendly "~"
-
-
+10. other component footprint creation
+11. Trace path final sizing arcing, angling, corner squaring - 0% Complete
+12. Final DRC check - 0% Complete
+13. First prototype - 0% Complete
+14. ???
+15. Profit?
 
 ## Future Plans
 
