@@ -5372,16 +5372,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 105.41) (xy 41.91 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20ab0a16-c4f5-47ce-a42c-3d5b401cae25")
-	)
-	(wire
-		(pts
 			(xy 227.33 124.46) (xy 224.79 124.46)
 		)
 		(stroke
@@ -5472,7 +5462,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 86.36) (xy 41.91 91.44)
+			(xy 41.91 86.36) (xy 41.91 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5632,7 +5622,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 99.06) (xy 41.91 105.41)
+			(xy 41.91 96.52) (xy 41.91 105.41)
 		)
 		(stroke
 			(width 0)
@@ -5992,6 +5982,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 105.41) (xy 41.91 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3e18f7b-1d3b-47da-ac71-0b0a97764f85")
+	)
+	(wire
+		(pts
 			(xy 105.41 127) (xy 105.41 124.46)
 		)
 		(stroke
@@ -6139,16 +6139,6 @@
 			(type default)
 		)
 		(uuid "f5d1ca7b-a190-47f3-8711-e53d0fb2eaf0")
-	)
-	(wire
-		(pts
-			(xy 41.91 105.41) (xy 41.91 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8331086-aac6-4af3-8a6c-e147b91b2ae2")
 	)
 	(wire
 		(pts
@@ -6412,7 +6402,7 @@
 	)
 	(global_label "~{SRST}"
 		(shape input)
-		(at 39.37 105.41 180)
+		(at 41.91 113.03 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6422,7 +6412,7 @@
 		)
 		(uuid "5bc5629b-0e55-440c-9af4-7d06883ef8a2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.3977 105.41 0)
+			(at 32.9377 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6807,6 +6797,30 @@
 		(uuid "e5296778-6bba-4ad4-8348-d278d08b7e57")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 158.75 105.5091 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "~{SRST}"
+		(shape input)
+		(at 48.26 105.41 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff30557c-52be-4ca8-81e4-b747a3249632")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 48.26 97.7682 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7486,7 +7500,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 41.91 95.25 270)
+		(at 41.91 92.71 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7497,7 +7511,7 @@
 		(fields_autoplaced yes)
 		(uuid "28903b7c-76f4-4c79-9762-a9c383742ad2")
 		(property "Reference" "D5"
-			(at 44.45 93.9799 90)
+			(at 44.45 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7508,7 +7522,7 @@
 			)
 		)
 		(property "Value" "1N4001"
-			(at 44.45 96.5199 90)
+			(at 44.45 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7519,7 +7533,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 41.91 95.25 0)
+			(at 41.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7530,7 +7544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 95.25 0)
+			(at 41.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7541,7 +7555,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 41.91 95.25 0)
+			(at 41.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7552,7 +7566,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 41.91 95.25 0)
+			(at 41.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7563,7 +7577,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 41.91 95.25 0)
+			(at 41.91 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

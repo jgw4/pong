@@ -5322,6 +5322,12 @@
 		(uuid "863b3a02-5e96-4a1b-84ab-04387f03c14a")
 	)
 	(junction
+		(at 100.33 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87f04e42-1bb8-4b06-98d9-6fc07fce691b")
+	)
+	(junction
 		(at 72.39 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5350,12 +5356,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95ef51da-6846-4eeb-b41f-debcb076dbbe")
-	)
-	(junction
-		(at 77.47 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "99bf8480-8e5d-4f37-845e-ae8abc852ac3")
 	)
 	(junction
 		(at 135.89 127)
@@ -5506,6 +5506,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e47834bd-149f-4ca8-8deb-b9b18d346998")
+	)
+	(junction
+		(at 77.47 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9a78ce4-40ae-4650-8037-5bd3bb8e6ab3")
 	)
 	(junction
 		(at 157.48 96.52)
@@ -5869,7 +5875,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 45.72) (xy 88.9 45.72)
+			(xy 77.47 45.72) (xy 100.33 45.72)
 		)
 		(stroke
 			(width 0)
@@ -6459,6 +6465,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 45.72) (xy 102.87 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba67bab6-1987-4114-aee7-a66a4a69e206")
+	)
+	(wire
+		(pts
 			(xy 274.32 127) (xy 274.32 157.48)
 		)
 		(stroke
@@ -6817,6 +6833,30 @@
 		)
 		(uuid "feb8a096-fedf-476a-a1ff-f02da2eddab9")
 	)
+	(global_label "P{slash}U"
+		(shape input)
+		(at 100.33 38.1 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "468d8862-cf96-4da6-9e4e-a3ceab2cf618")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.33 31.1838 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "6"
 		(shape input)
 		(at 27.94 40.64 180)
@@ -7087,7 +7127,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 88.9 45.72 270)
+		(at 102.87 45.72 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7098,7 +7138,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a2e33b0-41fe-4ee7-9292-5355e4205236")
 		(property "Reference" "#PWR05"
-			(at 85.09 45.72 0)
+			(at 99.06 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7109,7 +7149,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 92.71 45.7199 90)
+			(at 106.68 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7120,7 +7160,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 45.72 0)
+			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7131,7 +7171,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 45.72 0)
+			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7142,7 +7182,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 88.9 45.72 0)
+			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12131,6 +12171,88 @@
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
 					(reference "UC3")
 					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 100.33 41.91 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2eff5cc-75df-488d-bd2c-2e6679c80b52")
+		(property "Reference" "R14"
+			(at 102.87 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1K"
+			(at 102.87 43.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "pong:R_Axial_P400mils"
+			(at 99.314 41.656 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 100.33 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6fc9c0cd-f938-4d76-8084-d60347053298")
+		)
+		(pin "1"
+			(uuid "7fe63d0a-7d95-4020-a507-b5707cdf97f4")
+		)
+		(instances
+			(project "pong"
+				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
+					(reference "R14")
+					(unit 1)
 				)
 			)
 		)

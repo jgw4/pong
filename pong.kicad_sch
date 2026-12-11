@@ -2816,7 +2816,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "WIREHARNESSkicad_sch.kicad_sch"
+		(property "Sheetfile" "WIREHARNESS.kicad_sch"
 			(at 50.8 414.6046 0)
 			(show_name no)
 			(do_not_autoplace no)

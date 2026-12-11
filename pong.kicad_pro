@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "courtyards_overlap|380096226|-58374148|02e69047-ec80-46ef-a152-2cbfa45aabab|d7e96ea0-e20b-48cc-899b-c126fa96764f",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -711,7 +706,7 @@
         "uuid": "6c55baa6-be38-444e-ac95-9cecf812b759"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R14,#PWR1-2",
     "variants": []
   },
   "sheets": [

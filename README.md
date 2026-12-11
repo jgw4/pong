@@ -125,6 +125,7 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
 * Pin 3 or E7 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
 * made some general reduction in wires by increasing use of global net labels
+* A3 and B3 pins 1 were shown all going to the pullup/5v, they actually belong to separate nets
 
 
 # Plan/Progress
