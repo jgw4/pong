@@ -51,6 +51,7 @@
 			)
 			(layer "dielectric 1"
 				(type "core")
+				(color "#004800FF")
 				(thickness 1.51)
 				(material "FR4")
 				(epsilon_r 4.5)
