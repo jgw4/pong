@@ -5403,7 +5403,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.0"
+		(property "Value" "1.0UF"
 			(at 50.8 159.1309 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5414,7 +5414,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal"
+		(property "Footprint" "pong:pong_CP_Axial_P650mils"
 			(at 47.9552 162.56 0)
 			(hide yes)
 			(show_name no)

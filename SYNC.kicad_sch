@@ -3387,12 +3387,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
+		(symbol "Device:C_Polarized_US"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
 				(offset 0.254)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3410,7 +3411,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C"
+			(property "Value" "C_Polarized_US"
 				(at 0.635 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3422,7 +3423,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3443,7 +3444,7 @@
 					)
 				)
 			)
-			(property "Description" "Unpolarized capacitor"
+			(property "Description" "Polarized capacitor, US symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3465,7 +3466,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_*"
+			(property "ki_fp_filters" "CP_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3476,7 +3477,7 @@
 					)
 				)
 			)
-			(symbol "C_0_1"
+			(symbol "C_Polarized_US_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -3491,8 +3492,32 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -1.778 2.286) (xy -0.762 2.286)
 					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.778) (xy -1.27 2.794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -2.032 -1.27)
+					(mid 0 -0.5572)
+					(end 2.032 -1.27)
 					(stroke
 						(width 0.508)
 						(type default)
@@ -3502,7 +3527,7 @@
 					)
 				)
 			)
-			(symbol "C_1_1"
+			(symbol "C_Polarized_US_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -3523,7 +3548,7 @@
 				)
 				(pin passive line
 					(at 0 -3.81 90)
-					(length 2.794)
+					(length 3.302)
 					(name ""
 						(effects
 							(font
@@ -6073,8 +6098,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 134.62 162.56 90)
+		(lib_id "Device:C_Polarized_US")
+		(at 134.62 162.56 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6085,7 +6110,7 @@
 		(fields_autoplaced yes)
 		(uuid "4b12b2c1-6858-45a5-a1d5-bb26f8750cc1")
 		(property "Reference" "C3"
-			(at 134.62 154.94 90)
+			(at 135.255 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6095,7 +6120,7 @@
 			)
 		)
 		(property "Value" "5UF 10V"
-			(at 134.62 157.48 90)
+			(at 135.255 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6104,8 +6129,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Axial_L5.1mm_D3.1mm_P10.00mm_Horizontal"
-			(at 138.43 161.5948 0)
+		(property "Footprint" "pong:pong_CP_Axial_P700mils"
+			(at 134.62 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6126,7 +6151,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Polarized capacitor, US symbol"
 			(at 134.62 162.56 0)
 			(hide yes)
 			(show_name no)

@@ -103,12 +103,11 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * In progress: reworked the depiction of the power network to be more clear. created pullup network "P/U" instead of the older style resistor symbol with arrow
 * Connected B5 pin 10 to the pullup network. original schematic showed this connection.
 * connected pins 3 and 11 of F2 to the pullup net. pins were not notated on any schematic but traces show them connected to the net.
-* connected pin 10 of UC8 to the pullup net, after /SRST.
 * connected pins 1 of A3 and B3 to the pullup net instead of 5V
 * added E7 pins 10 and 13 to the pullup net. this was not on any schematic but was present on the traces.
 * E7 pins 1 and 4 are not connected. only pin 1 is connected to the pullup network. pin 4 is unconnected.
 * B7 pins 4 and 5 were swapped, 4 should connect to /HSYNC net.
-* The 8000UF capacitor was not marked as polarized. this has been corrected
+* The 8000UF and 250UF capacitors were not marked as polarized. this has been corrected
 * Transistors were either mislabeled or not appropriate for board. should be 2N3904 and 2N3906 transistors
 * Q1 symbol mas mirrored, pins mislabeled. pin 1= emitter
 * G3 pins 4 and 5 were swapped, 4 should go to pin 6 of F3
@@ -125,8 +124,8 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
 * Pin 3 or E7 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
 * made some general reduction in wires by increasing use of global net labels
-* A3 and B3 pins 1 were shown all going to the pullup/5v, they actually belong to separate nets
-
+* Video sync resistor 22K was mislabeled, actually 2.2K
+* sync capacitor 5UF 10v is actually polarized
 
 # Plan/Progress
 
@@ -151,7 +150,7 @@ Below is the roadmap to see this project to completion, based on my guess of how
 7. Second DRC check - 100% Complete
 8. Dimensional checks (mils grid compliance, edge connector sizing, H/V alignment of vias) - 0% Completed
 9. DIP Solderpad resizing/matching to reference - 100% complete
-10. other component footprint creation
+10. other component footprint creation -0% Complete
 11. Trace path final sizing arcing, angling, corner squaring - 0% Complete
 12. Final DRC check - 0% Complete
 13. First prototype - 0% Complete
