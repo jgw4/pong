@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 5.08 0 180)
 		(layer "F.Fab")
-		(uuid "b3c57a66-1af4-435a-ba2e-9603d6803c7a")
+		(uuid "c0b27fe2-34a4-4d13-90c2-87d1bab18224")
 		(effects
 			(font
 				(face "Routed Gothic")
@@ -108,7 +108,7 @@
 	(property "Value" "R_Axial_P400mils"
 		(at 13.208 0 90)
 		(layer "F.SilkS")
-		(uuid "bc0f7f20-ea66-41c0-a196-93a1a9194ac8")
+		(uuid "974651e2-e78b-4ab8-a5dc-f2611828fe73")
 		(effects
 			(font
 				(face "Routed Gothic")
@@ -400,7 +400,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b6429b3c-9b01-4755-b689-44f472f0067e")
+		(uuid "66607b4d-746d-427b-81bb-30ca126eb721")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -411,7 +411,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6c7bc1aa-be18-452b-8520-6aedcac295bb")
+		(uuid "9f96ed7e-a949-4071-9de7-6ca56970335b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -422,7 +422,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "32d7fac1-cef8-408e-9a82-0e3811c7dda6")
+		(uuid "5af19e1c-48a7-4460-9aca-19e64690d242")
 		(effects
 			(font
 				(size 1 1)
@@ -441,7 +441,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "9041afc9-1a3a-40ca-8bd6-5baf84bae0e4")
+		(uuid "d9266c5d-d941-4971-a802-0e610ed86de5")
 	)
 	(fp_line
 		(start 0 0)
@@ -451,7 +451,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "888fed73-38c3-4d49-b7d0-64ebfde38b19")
+		(uuid "6c418129-2ebd-4989-a91f-f3385c312990")
 	)
 	(fp_line
 		(start 10.16 0)
@@ -461,7 +461,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e64b9a1d-511d-4663-beaf-9fc3d2450c2b")
+		(uuid "bfcc1838-2197-4501-86f5-677c72c8bc17")
 	)
 	(fp_rect
 		(start 1.93 -1.25)
@@ -472,23 +472,23 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "d7375b7b-c727-4541-8521-19c0947ef51f")
+		(uuid "34041099-88a8-45b8-9b6d-4f29b230fc39")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
-		(size 2.54 2.54)
+		(size 2.286 2.286)
 		(drill 0.762)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4f78b8c6-a0af-4932-96eb-931be253f29f")
+		(uuid "6235ff83-c8cb-4f9e-b367-32c5db4925b2")
 	)
 	(pad "2" thru_hole circle
 		(at 10.16 0)
-		(size 2.54 2.54)
+		(size 2.286 2.286)
 		(drill 0.762)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "318aa420-89e6-4a46-9a2e-30b6457b71ca")
+		(uuid "58aa54ca-9891-4ad4-88b4-7769a4fa64bb")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal.step"

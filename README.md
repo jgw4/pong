@@ -25,14 +25,14 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 ## Physical
 
 * Dimensions: 15550x8660 mils excluding edge connector
-* Mounting hole dimensions: 15000x8000 mils (best estimate from scan)
+* Mounting hole dimensions: 15???x8??? mils (best estimate from scan)
 * DIP socket pattern: 1350x850 mils
 * Closest Board Font: Routed Gothic
 * Edge connector:156 mil pitch 22 position, both sides
 
 ## Components
 
-* Fun fact: this board was design to accept both axial Thruhole and radial chassis-mount 8000UF filter capacitors for the DC power supply. My assumption is this was done to source the cheapest one regardless of form factor. On the pcb file the Chassis mount is linked to the schematic while the Thruhole is placed as a board only file
+* This board was design to accept 2 different lead spacings of axial thruhole or a radial chassis-mount 8000UF filter capacitor for the DC power supply. My assumption is this was done to source the cheapest one regardless of form factor. On the pcb file the Chassis mount is linked to the schematic while the Thruhole is placed as a board only file with 2 different pad sets
 
 ## Additional Features
 
@@ -125,6 +125,7 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
 * E7p3 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
 * Video sync resistor 22K was mislabeled, actually 2.2K
+* The pull-up resistor network is actually composed of 2 resistors, one left of D9 and one left of B4. they are in series with each other and I have added a corresponding resistor to the schematic
 
 ## Clarifications
 
@@ -154,10 +155,10 @@ Below is the roadmap to see this project to completion, based on my guess of how
 5. Initial DRC check - 100% Complete
 6. Second Schematic editing pass - 100% Complete
 7. Second DRC check - 100% Complete
-8. Dimensional checks (mils grid compliance, edge connector sizing, H/V alignment of vias) - 0% Completed
+8. Dimensional checks (mils grid compliance, edge connector sizing, H/V alignment of vias) - 90% Completed
 9. DIP Solderpad resizing/matching to reference - 100% complete
-10. other component footprint creation -0% Complete
-11. Trace path final sizing arcing, angling, corner squaring - 0% Complete
+10. other component footprint creation -100% Complete
+11. Trace path final sizing arcing, angling, corner squaring - 50% Complete
 12. Final DRC check - 0% Complete
 13. First prototype - 0% Complete
 14. ???

@@ -5125,6 +5125,12 @@
 		(uuid "63c92c71-fa81-4d24-b551-d551b1912ce1")
 	)
 	(junction
+		(at 87.63 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "665ee44b-862b-41ef-aeac-87039b8f9c6c")
+	)
+	(junction
 		(at 135.89 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5153,6 +5159,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "824ce746-1c08-405a-b14c-2db4f8f0975f")
+	)
+	(junction
+		(at 80.01 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8422afe9-f16a-49de-b823-0a26f9008c03")
 	)
 	(junction
 		(at 200.66 121.92)
@@ -5584,6 +5596,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 30.48) (xy 87.63 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2479b61e-ae64-4dfb-baf3-f4cf14d6d6cb")
+	)
+	(wire
+		(pts
 			(xy 40.64 40.64) (xy 40.64 50.8)
 		)
 		(stroke
@@ -5814,7 +5836,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 38.1) (xy 88.9 40.64)
+			(xy 99.06 38.1) (xy 99.06 40.64)
 		)
 		(stroke
 			(width 0)
@@ -6191,6 +6213,16 @@
 			(type default)
 		)
 		(uuid "98e54adb-9c81-42f6-8f86-5da13107a55a")
+	)
+	(wire
+		(pts
+			(xy 80.01 30.48) (xy 80.01 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ab10193-0eab-496c-bc9b-38b9119152e3")
 	)
 	(wire
 		(pts
@@ -6604,7 +6636,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 40.64) (xy 88.9 40.64)
+			(xy 87.63 40.64) (xy 99.06 40.64)
 		)
 		(stroke
 			(width 0)
@@ -6664,7 +6696,7 @@
 	)
 	(global_label "P{slash}U"
 		(shape input)
-		(at 88.9 40.64 0)
+		(at 99.06 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6674,7 +6706,7 @@
 		)
 		(uuid "627d51aa-3aa0-4335-b086-f11b4f022848")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.8162 40.64 0)
+			(at 105.9762 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6766,7 +6798,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "pong:pong_DO-41_SOD81_P400mils"
 			(at 31.75 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -8819,7 +8851,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "pong:pong_DO-41_SOD81_P400mils"
 			(at 31.75 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8884,6 +8916,85 @@
 			(project "pong"
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 83.82 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8f166281-bf8a-4b6a-ac27-6f1bf3988859")
+		(property "Reference" "R14"
+			(at 83.82 24.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 83.82 26.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "pong:R_Axial_P400mils"
+			(at 84.074 29.464 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 83.82 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3efa8012-497f-4915-934e-b3e465dd1485")
+		)
+		(pin "1"
+			(uuid "9fa5ad59-869e-461b-a2f2-6eb2cc4ea6a0")
+		)
+		(instances
+			(project "pong"
+				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -9363,7 +9474,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 88.9 38.1 0)
+		(at 99.06 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9374,7 +9485,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ab0fbd7-22fb-49f8-bb70-90955bcaebbb")
 		(property "Reference" "#PWR9"
-			(at 88.9 41.91 0)
+			(at 99.06 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9385,7 +9496,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 91.44 36.8299 0)
+			(at 101.6 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9396,7 +9507,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 38.1 0)
+			(at 99.06 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9407,7 +9518,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 38.1 0)
+			(at 99.06 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9418,7 +9529,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 88.9 38.1 0)
+			(at 99.06 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -7538,7 +7538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "pong:pong_DO-41_SOD81_P400mils"
 			(at 46.99 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8256,7 +8256,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P10.16mm_Horizontal"
+		(property "Footprint" "pong:pong_DO-35_SOD27_P400mils"
 			(at 118.11 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8516,7 +8516,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P10.16mm_Horizontal"
+		(property "Footprint" "pong:pong_DO-35_SOD27_P400mils"
 			(at 64.77 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9540,7 +9540,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P10.16mm_Horizontal"
+		(property "Footprint" "pong:pong_DO-35_SOD27_P400mils"
 			(at 110.49 55.88 0)
 			(hide yes)
 			(show_name no)

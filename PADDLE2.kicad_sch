@@ -6029,7 +6029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P10.16mm_Horizontal"
+		(property "Footprint" "pong:pong_DO-35_SOD27_P400mils"
 			(at 50.8 74.295 0)
 			(hide yes)
 			(show_name no)

@@ -5744,7 +5744,7 @@
 				)
 			)
 		)
-		(property "Value" "100pF"
+		(property "Value" "100PF"
 			(at 81.28 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,7 +5754,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm"
+		(property "Footprint" "pong:pong_C_Disc_D10.5mm_W5.0mm_P300mils"
 			(at 77.47 141.9352 0)
 			(hide yes)
 			(show_name no)
@@ -5950,7 +5950,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_HC49-U_Vertical"
+		(property "Footprint" "pong:pong_Crystal_HC49-U_Vertical"
 			(at 36.83 140.97 0)
 			(hide yes)
 			(show_name no)
