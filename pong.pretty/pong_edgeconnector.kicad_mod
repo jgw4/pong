@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "4b6d0011-c2b6-494f-b131-35df18c421e7")
+		(uuid "2ed90316-10fe-486f-a207-4802e46df506")
 		(effects
 			(font
 				(size 1 1)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "01256109-6a6d-4a4c-9ae4-119af528a3c3")
+		(uuid "50622e2c-cb63-4b6b-bb57-c54fc806d6c3")
 		(effects
 			(font
 				(size 1 1)
@@ -34,7 +34,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3720bae0-72fa-4f2a-b6a5-e4f5f23dec0f")
+		(uuid "3e27e439-589d-40fb-967c-f7722a004f2e")
 		(effects
 			(font
 				(size 1 1)
@@ -47,7 +47,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eda288b9-ca3e-44d6-908c-22764bdfb13d")
+		(uuid "fd01cee7-46e4-47e5-b8aa-071a499104da")
 		(effects
 			(font
 				(size 1 1)
@@ -61,53 +61,53 @@
 		(start 7.239 -3.4798)
 		(end 0.508 -3.4798)
 		(stroke
-			(width 0.0508)
+			(width 0.254)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "9f3e988e-640c-40e6-abba-d3bbe42f5b3a")
+		(uuid "e49f6490-8929-4253-a303-6ee4d4a87a0d")
 	)
 	(fp_line
 		(start 7.239 -3.4798)
 		(end 7.239 86.6902)
 		(stroke
-			(width 0.0508)
+			(width 0.254)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "ea2766b5-f4f7-4a88-b5ea-d6c7deb7f09f")
+		(uuid "f4257824-6186-4ba1-bdc9-a3f839d84442")
 	)
 	(fp_line
 		(start 7.239 86.6902)
 		(end 0.508 86.6902)
 		(stroke
-			(width 0.0508)
+			(width 0.254)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "4c8f58de-6ae2-406c-8de5-351f757a52e5")
+		(uuid "5d38ee49-3f81-41c9-a278-5ce43f61b32d")
 	)
 	(fp_arc
 		(start -2.667 89.8652)
 		(mid -1.737064 87.620136)
 		(end 0.508 86.6902)
 		(stroke
-			(width 0.0508)
+			(width 0.254)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "796b4325-6801-49f1-8da3-28fa1e499ba2")
+		(uuid "51ac36c3-a849-4319-8b04-51cfc2f449ce")
 	)
 	(fp_arc
 		(start 0.50802 -3.47984)
 		(mid -1.737043 -4.409771)
 		(end -2.66698 -6.65484)
 		(stroke
-			(width 0.0508)
+			(width 0.254)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "ba7f320c-982a-410f-9dfd-bffc550f273f")
+		(uuid "3e9b8d21-3d17-4354-a458-fa04f0885417")
 	)
 	(pad "1" connect custom
 		(at 0 0)
@@ -132,7 +132,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "21e74095-67da-485b-b7c3-cc8071b02db0")
+		(uuid "35ce9b27-16a7-44f0-9c4a-89abc4e1f052")
 	)
 	(pad "2" connect custom
 		(at 0 3.9624)
@@ -157,7 +157,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "291a86de-9f24-47e9-b73c-8fa12d544d2a")
+		(uuid "241a0590-0a13-402d-bb16-2b005edae963")
 	)
 	(pad "3" connect custom
 		(at 0 7.9248)
@@ -182,7 +182,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "19a37a74-7702-48c6-aa50-9afc98412520")
+		(uuid "46f34949-7f25-4c5c-a471-9bf4a3287734")
 	)
 	(pad "4" connect custom
 		(at 0 11.8872)
@@ -207,7 +207,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "ec8a1dd9-6fd3-4f31-aea0-bba3da497751")
+		(uuid "0e143441-2c71-4c1f-b847-8e0ab6beef0d")
 	)
 	(pad "5" connect custom
 		(at 0 15.8496)
@@ -232,7 +232,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "37e5758c-1f26-4708-b618-7c647842db29")
+		(uuid "f0de6912-e6b2-4f05-aeeb-1ebed639ce52")
 	)
 	(pad "6" connect custom
 		(at 0 19.812)
@@ -257,7 +257,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "36ba1712-5c02-4d13-810d-bb1061bda608")
+		(uuid "35e19d76-1fca-44cd-b634-2516a514fc2f")
 	)
 	(pad "7" connect custom
 		(at 0 23.7744)
@@ -282,7 +282,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "0988c62c-b1e5-477f-8d05-e4f4760ff114")
+		(uuid "37aa1d81-7e69-4eef-8734-cde37fd66b32")
 	)
 	(pad "8" connect custom
 		(at 0 27.7368)
@@ -307,7 +307,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "c00e8e66-9a17-4148-8bca-3fe579fbcc1d")
+		(uuid "2107142c-60b0-4f3e-ac78-9be6a787682e")
 	)
 	(pad "9" connect custom
 		(at 0 31.6992)
@@ -332,7 +332,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "7d0bb2c7-5ab4-4140-a5a0-b6c4e22f686b")
+		(uuid "53f76a47-3d5e-4e46-ab12-e01857f9a45a")
 	)
 	(pad "10" connect custom
 		(at 0 35.6616)
@@ -357,7 +357,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "4b7d5361-85ea-4159-af31-d498462a9891")
+		(uuid "a3303b93-a243-44ed-9021-0ba232da48bd")
 	)
 	(pad "11" connect custom
 		(at 0 39.624)
@@ -382,7 +382,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "3a06ea62-9198-445f-bda0-e5a45291d009")
+		(uuid "71207f02-ff5f-477c-9818-5c07f52f482f")
 	)
 	(pad "12" connect custom
 		(at 0 43.5864)
@@ -407,7 +407,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "cebd5406-975f-4214-abf1-3c1543a7640b")
+		(uuid "f2e1643c-ef18-4574-9f86-a77f15ad08ef")
 	)
 	(pad "13" connect custom
 		(at 0 47.5488)
@@ -432,7 +432,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "4ef37f8b-6775-4d18-99a5-cf41b4cb8e76")
+		(uuid "d50756d6-29be-4a70-9416-799859f2660d")
 	)
 	(pad "14" connect custom
 		(at 0 51.5112)
@@ -457,7 +457,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "c913715f-92bf-43d7-a89e-1e33571a91d3")
+		(uuid "2c643ed7-c58e-41ff-8652-f2bc3ab92fb7")
 	)
 	(pad "15" connect custom
 		(at 0 55.4736)
@@ -482,7 +482,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "286a0af2-f30d-42d2-a1ab-61fddec4030c")
+		(uuid "324b1abd-fabd-4e4c-bdd7-f73f9f52a5f8")
 	)
 	(pad "16" connect custom
 		(at 0 59.436)
@@ -507,7 +507,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "da88a92d-983a-4a7a-9fdc-9e3b86b6d229")
+		(uuid "9d420cb6-3a04-46d1-a3b8-531604a21ea2")
 	)
 	(pad "17" connect custom
 		(at 0 63.3984)
@@ -532,7 +532,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "1180da96-743e-415e-b45c-3a13c60ff87d")
+		(uuid "88831bf9-9f37-4dbc-8367-5546e3a4dea8")
 	)
 	(pad "18" connect custom
 		(at 0 67.3608)
@@ -557,7 +557,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "1d88f68d-86e0-4c43-a113-dc13eea3e0b5")
+		(uuid "cac1b097-5c12-4caa-9e26-01855ef27622")
 	)
 	(pad "19" connect custom
 		(at 0 71.3232)
@@ -582,7 +582,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "e3fa2102-71c2-4726-9b36-3f9b3602af25")
+		(uuid "791c86e1-cead-48e6-be10-0b95426b0dca")
 	)
 	(pad "20" connect custom
 		(at 0 75.2856)
@@ -607,7 +607,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "6fb83af1-0c8c-41e0-8fa2-6769ea408a68")
+		(uuid "2518a859-1db9-4430-8448-d60418d3a30f")
 	)
 	(pad "21" connect custom
 		(at 0 79.248)
@@ -632,7 +632,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "924bf185-edd9-47a7-bb7c-8f1eb50e7bdd")
+		(uuid "40e26e4c-6ae3-4d5e-be0f-e3b329ea83bc")
 	)
 	(pad "22" connect custom
 		(at 0 83.2104)
@@ -657,7 +657,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "93ae2ef1-94ca-4d8b-b09e-6886023ee599")
+		(uuid "972ac00d-8bdd-4aa0-8433-138fd099f06d")
 	)
 	(pad "23" connect custom
 		(at 0 0)
@@ -682,7 +682,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "d59ce3df-b43f-48dc-a70f-f6803d6016ee")
+		(uuid "0147a3ab-56b4-40c8-a8da-c4057f1c4d3b")
 	)
 	(pad "24" connect custom
 		(at 0 3.9624)
@@ -707,7 +707,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "3fd053e7-1a86-46b3-bec1-d68e09259133")
+		(uuid "a8256f1e-06bf-4346-a227-ce9aec81c926")
 	)
 	(pad "25" connect custom
 		(at 0 7.9248)
@@ -732,7 +732,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "0efc1659-b45c-47cd-8e19-8878c035cfb7")
+		(uuid "a128c6f3-277f-475d-b1bc-97a624c46b15")
 	)
 	(pad "26" connect custom
 		(at 0 11.8872)
@@ -757,7 +757,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "6e3fdd5a-d765-4316-b692-8b596b2e5e32")
+		(uuid "d6029c47-af1b-4752-8da9-6461c154f72c")
 	)
 	(pad "27" connect custom
 		(at 0 15.8496)
@@ -782,7 +782,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "5ed2b203-4910-4323-9ef9-d8045634e334")
+		(uuid "48d61d73-e278-4753-a549-7d54c9682539")
 	)
 	(pad "28" connect custom
 		(at 0 19.812)
@@ -807,7 +807,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "6873cf08-c7b3-4598-b17a-8ef441422100")
+		(uuid "19e5c944-f9ff-4ec4-aa91-8ba2379e6575")
 	)
 	(pad "29" connect custom
 		(at 0 23.7744)
@@ -832,7 +832,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "cf5e5b54-a591-4525-b62f-4efb32c97e0c")
+		(uuid "e41c0447-ba8f-4c52-8006-1270cb758823")
 	)
 	(pad "30" connect custom
 		(at 0 27.7368)
@@ -857,7 +857,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "bd6969f0-7fed-4415-b67b-cd21ec1b6997")
+		(uuid "9a8f67d1-96dc-43a8-8370-c5051f56d06e")
 	)
 	(pad "31" connect custom
 		(at 0 31.6992)
@@ -882,7 +882,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "fb098c77-fb26-45e9-8a80-2a59f9867090")
+		(uuid "dfdf397c-85d3-4843-8648-25fbaa0a6fb9")
 	)
 	(pad "32" connect custom
 		(at 0 35.6616)
@@ -907,7 +907,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "c6e41a32-f7af-4b1c-96d8-e5b64b8ba8ea")
+		(uuid "e87800a0-3963-495f-8703-bbe5bb42b08e")
 	)
 	(pad "33" connect custom
 		(at 0 39.624)
@@ -932,7 +932,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "385361cc-6c9e-41af-a2ac-3153c2d10af4")
+		(uuid "43033766-c406-4f65-8db0-ca94fe645a2a")
 	)
 	(pad "34" connect custom
 		(at 0 43.5864)
@@ -957,7 +957,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "9771f1df-1d39-4581-a27a-802c1cf83edb")
+		(uuid "3fd63c34-53df-454d-8364-ccb92f5ba9ff")
 	)
 	(pad "35" connect custom
 		(at 0 47.5488)
@@ -982,7 +982,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "b38b0f24-d674-4850-80d5-1dc2bb14f5d4")
+		(uuid "04f5f08c-9258-4351-8065-8bda5d803a44")
 	)
 	(pad "36" connect custom
 		(at 0 51.5112)
@@ -1007,7 +1007,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "e09df7c0-70dc-42d7-93f3-c85092d1f894")
+		(uuid "d30007db-386e-4c11-968a-076007083204")
 	)
 	(pad "37" connect custom
 		(at 0 55.4736)
@@ -1032,7 +1032,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "e5445176-c2a5-439d-b8be-bc656673fc69")
+		(uuid "874246bb-9491-44b1-9e3a-bf1c052363f4")
 	)
 	(pad "38" connect custom
 		(at 0 59.436)
@@ -1057,7 +1057,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "9a556608-0a56-4fc1-b868-c313d9dd1a35")
+		(uuid "620f3f3f-2d99-4b95-9495-86ba46888899")
 	)
 	(pad "39" connect custom
 		(at 0 63.3984)
@@ -1082,7 +1082,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "6d1790f7-4980-470a-aa37-0c4181b36643")
+		(uuid "72730e34-1e63-4428-8a53-215e2a8c896d")
 	)
 	(pad "40" connect custom
 		(at 0 67.3608)
@@ -1107,7 +1107,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "df897a7b-2bac-42aa-a3ac-a0808dc1b6fe")
+		(uuid "d471ed35-671f-464a-82d4-468ff141e167")
 	)
 	(pad "41" connect custom
 		(at 0 71.3232)
@@ -1132,7 +1132,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "5fc0c209-9582-4f98-bdc0-d69a46c2b94d")
+		(uuid "0456061d-4579-42e5-a2ac-c814a02d2247")
 	)
 	(pad "42" connect custom
 		(at 0 75.2856)
@@ -1157,7 +1157,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "34d8be71-f2cd-4a26-a7b2-4c5d0d9e499d")
+		(uuid "930f5c61-3689-4709-8a27-b9308a0683cb")
 	)
 	(pad "43" connect custom
 		(at 0 79.248)
@@ -1182,7 +1182,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "492fdd96-6eab-475d-abbf-000102d114c8")
+		(uuid "dcb15ce7-5eac-453f-be5c-294a9de1b02c")
 	)
 	(pad "44" connect custom
 		(at 0 83.2104)
@@ -1207,7 +1207,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "c4c8b9cc-f7fd-484f-be49-8a49b0b07ed0")
+		(uuid "a00bed98-b6c2-4c0e-befb-e105b4218efa")
 	)
 	(embedded_fonts no)
 )

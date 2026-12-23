@@ -39,7 +39,7 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.762,
+          "drill": 0.7874,
           "height": 1.27,
           "width": 3.175
         },
@@ -254,7 +254,7 @@
         },
         {
           "diameter": 1.905,
-          "drill": 0.762
+          "drill": 0.7874
         }
       ],
       "zones_allow_external_fillets": false

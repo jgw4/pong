@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "PONG")
-		(date "2026-12-10")
+		(date "2026-12-23")
 		(rev "E")
 		(company "ATARI(R), Inc.")
 		(comment 1 "REVISED: @JGW4 - 2026")
@@ -4366,6 +4366,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 68.58) (xy 187.96 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75587730-6d92-4874-b7db-7b50875fe3f3")
+	)
+	(wire
+		(pts
 			(xy 81.28 90.17) (xy 105.41 90.17)
 		)
 		(stroke
@@ -4810,9 +4820,9 @@
 			)
 		)
 	)
-	(global_label "P{slash}U"
+	(global_label "P/U2"
 		(shape input)
-		(at 187.96 68.58 180)
+		(at 187.96 71.12 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4822,7 +4832,7 @@
 		)
 		(uuid "311a4628-3073-45ec-920a-1f82308ce02e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.0438 68.58 0)
+			(at 181.0438 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4903,30 +4913,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "P{slash}U"
-		(shape input)
-		(at 187.96 73.66 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "50a19259-e33f-44d9-be50-37260d4f2a35")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 181.0438 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -5338,7 +5324,7 @@
 			)
 		)
 	)
-	(global_label "P{slash}U"
+	(global_label "P/U2"
 		(shape input)
 		(at 107.95 58.42 90)
 		(fields_autoplaced yes)

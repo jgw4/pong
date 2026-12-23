@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "PONG")
-		(date "2026-12-10")
+		(date "2026-12-23")
 		(rev "E")
 		(company "ATARI(R), Inc.")
 		(comment 1 "REVISED: @JGW4 - 2026")
@@ -4798,145 +4798,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:VCC"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "VCC"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"VCC\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "VCC_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "VCC_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 246.38 26.67)
@@ -5123,12 +4984,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63c92c71-fa81-4d24-b551-d551b1912ce1")
-	)
-	(junction
-		(at 87.63 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "665ee44b-862b-41ef-aeac-87039b8f9c6c")
 	)
 	(junction
 		(at 135.89 96.52)
@@ -5596,16 +5451,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 30.48) (xy 87.63 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2479b61e-ae64-4dfb-baf3-f4cf14d6d6cb")
-	)
-	(wire
-		(pts
 			(xy 40.64 40.64) (xy 40.64 50.8)
 		)
 		(stroke
@@ -5833,16 +5678,6 @@
 			(type default)
 		)
 		(uuid "54ad0bbc-5b27-4f6c-8370-ae2b51df7942")
-	)
-	(wire
-		(pts
-			(xy 99.06 38.1) (xy 99.06 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d8e332c-6c8f-4105-a2cf-4ad297f1c75a")
 	)
 	(wire
 		(pts
@@ -6636,16 +6471,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 40.64) (xy 99.06 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f653af01-1311-407e-87ae-032fe4df90ef")
-	)
-	(wire
-		(pts
 			(xy 179.07 127) (xy 179.07 129.54)
 		)
 		(stroke
@@ -6694,9 +6519,9 @@
 		)
 		(uuid "feb8a096-fedf-476a-a1ff-f02da2eddab9")
 	)
-	(global_label "P{slash}U"
+	(global_label "P/U2"
 		(shape input)
-		(at 99.06 40.64 0)
+		(at 87.63 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6704,9 +6529,33 @@
 			)
 			(justify left)
 		)
-		(uuid "627d51aa-3aa0-4335-b086-f11b4f022848")
+		(uuid "13e70f99-8387-4d89-a549-6dfc46c266fc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.9762 40.64 0)
+			(at 94.5462 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "P{slash}U"
+		(shape input)
+		(at 87.63 30.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ac821092-13de-4157-beea-656d123d0383")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 94.5462 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9468,85 +9317,6 @@
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
 					(reference "UF5")
 					(unit 5)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 99.06 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9ab0fbd7-22fb-49f8-bb70-90955bcaebbb")
-		(property "Reference" "#PWR9"
-			(at 99.06 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 101.6 36.8299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 99.06 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cfb1bbad-c1bd-4190-a8da-4b8e1073f6aa")
-		)
-		(instances
-			(project "pong"
-				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
-					(reference "#PWR9")
-					(unit 1)
 				)
 			)
 		)

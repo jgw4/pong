@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "PONG")
-		(date "2026-12-10")
+		(date "2026-12-23")
 		(rev "E")
 		(company "ATARI(R), Inc.")
 		(comment 1 "REVISED: @JGW4 - 2026")

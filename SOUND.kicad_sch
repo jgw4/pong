@@ -6,7 +6,7 @@
 	(paper "USLetter")
 	(title_block
 		(title "PONG")
-		(date "2026-12-10")
+		(date "2026-12-23")
 		(rev "E")
 		(company "ATARI(R), Inc.")
 		(comment 1 "REVISED: @JGW4 - 2026")
@@ -3795,7 +3795,7 @@
 			)
 		)
 	)
-	(global_label "P/U"
+	(global_label "P/U2"
 		(shape input)
 		(at 59.69 93.98 90)
 		(fields_autoplaced yes)

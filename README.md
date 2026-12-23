@@ -3,13 +3,16 @@
 This repository contains an in-progress 1:1 reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1972, in both appearance and function. This replica board is accurate, to the trace, to the original board, preserving all "mistakes" found on the original board that affect gameplay. 
 
 
-## Front of Board Progress
-![progress front](./img/progressfront.png)
+## Front Copper
+![Front Copper](./img/pong-F_Cu.svg)
 
-## Back of Board Progress
-![progress back](./img/progressback.png)
+## Back Copper
+![Back Copper](./img/pong-B_Cu.svg)
 
-A series of schematics exist natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. ThE schematics are fully reconciled against a trace-by-trace rebuild of the board from a scanned desoldered board, with the board traces being treated as the definitive connection. Many errors in the contemporary schematics were discovered using this method, and the full list is described below in the [Errata Section](#fixed-schematic-errata).
+## Fab Plot
+![Fab Plot](./img/pong-F_Fab.svg)
+
+A series of schematics exist natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. The schematics are fully reconciled against a trace-by-trace rebuild of the board from a scanned desoldered board, with the board traces being treated as the definitive connection. Many errors in the contemporary schematics were discovered using this method, and the full list is described below in the [Errata Section](#fixed-schematic-errata).
 
 
 My hope is that this can serve as:
@@ -125,7 +128,7 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
 * E7p3 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
 * Video sync resistor 22K was mislabeled, actually 2.2K
-* The pull-up resistor network is actually composed of 2 resistors, one left of D9 and one left of B4. they are in series with each other and I have added a corresponding resistor to the schematic
+* The pull-up resistor network is actually composed of 2 resistors, one left of D9 and one left of B4. I have added another corresponding resistor to the schematic. I also added independent net labels to them, as some ICs are connected only to one or the other
 
 ## Clarifications
 
