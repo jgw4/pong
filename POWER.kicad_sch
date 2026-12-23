@@ -9839,7 +9839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6c88804-d63c-411c-9904-3d11d0d155ae")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 57.15 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9905,7 +9905,7 @@
 		(instances
 			(project "pong"
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -10559,7 +10559,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b845a3ef-0a21-493e-9d3c-4366622d7a3e")
-		(property "Reference" "C26"
+		(property "Reference" "C25"
 			(at 237.49 42.1639 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10623,7 +10623,7 @@
 		(instances
 			(project "pong"
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
-					(reference "C26")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -11897,7 +11897,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3d9e9b9-7c18-40d6-9ef1-6a7839ffb001")
-		(property "Reference" "C25"
+		(property "Reference" "C24"
 			(at 226.06 42.1639 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11961,7 +11961,7 @@
 		(instances
 			(project "pong"
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/5b167edd-bd23-45e2-aa73-9f69e0f47c29"
-					(reference "C25")
+					(reference "C24")
 					(unit 1)
 				)
 			)

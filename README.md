@@ -1,6 +1,14 @@
-# About This Project
+# About
 
-This repository contains an in-progress 1:1 reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1972, in both appearance and function. This replica board is accurate, to the trace, to the original board, preserving all "mistakes" found on the original board that affect gameplay. 
+This repository contains a 1:1 reverse-engineering of the original SYGYZY "PONG" Revision E arcade game PCB released in 1973, identical in both appearance and function. This replica board is accurate, to the trace, to the original board, preserving all "mistakes" that affect gameplay, redrawn entirely in KiCad 10. 
+
+[Schematic PDF](./pong.pdf)
+
+[CSV BOM](./pong.csv)
+
+[Gerbers](./gerbers/)
+
+[Fab Plot](./img/pong-F_Fab.svg)
 
 
 ## Front Copper
@@ -12,18 +20,18 @@ This repository contains an in-progress 1:1 reverse-engineering of the original 
 ## Fab Plot
 ![Fab Plot](./img/pong-F_Fab.svg)
 
-A series of schematics exist natively in KiCad based on a schematic created previously by Dan Boris (see [PongSchematic.pdf](./doc/PongSchematic.pdf)), which itself was based off an original set of hand-drawn Atari schematics. The schematics are fully reconciled against a trace-by-trace rebuild of the board from a scanned desoldered board, with the board traces being treated as the definitive connection. Many errors in the contemporary schematics were discovered using this method, and the full list is described below in the [Errata Section](#fixed-schematic-errata).
+This project is the first that I know of where the Atari schematic has been fully digitized and reconciled with the actual board traces via DRC. This board's schematic can be considered as error-free and definitive as the originals, due to extensive corrections done to a set of segmented schematics first drawn up by one "Dan Boris c. 2006/7, reconciled with the board traces themselves and the original 1-page Atari Schematic. For a full list of changes from Dan's Schematic, see the [Errata Section](#fixed-schematic-errata) below.
 
-
+# Why
 My hope is that this can serve as:
 1) a teaching tool for others who want to learn TTL logic
 2) a diagnostic tool for those with existing pong boards
 3) a source document for hobbyists that maybe want to create or modify the original board for themselves
 4) a source for history and/or preservationist-minded people to appreciate the pong board digitally within a modern EDA, as PONG is considered a historically significant video game, and an impressive example of analog computing. With PONG games becoming rarer, older, and more in disrepair with each passing year, knowledge and information about the boards tend to become lost.
 
-There are a few very useful documentation pieces out there, such as a 106-page dissection of the game by Dr. Hugo R. Holden, which I have mirrored within /doc/ in this repository.
+There are a few very useful documentation pieces out there, such as a 106-page dissection of the game by Dr. Hugo R. Holden, which I have mirrored [here](./doc/LAWN_TENNIS.pdf).
 
-# About the board
+# Board Details
 
 ## Physical
 
@@ -50,14 +58,15 @@ There are a few very useful documentation pieces out there, such as a 106-page d
 
 ## Modifying
 
-The `pong.kicad_pcb` file relies on [routed-gothic.ttf](./doc/routed-gothic.ttf). please install before using.
+The file `pong.kicad_pcb` relies on installing [routed-gothic.ttf](./doc/routed-gothic.ttf). Please install before using.
 
 ## Manufacturing
 
 If you are so inclined to manufacture this PCB for yourself, there are a few things you should consider:
 
-* For max historical accuracy, refrain from sending the silkscreen or soldermask files to the manufacturer. The original boards can appear green, but I think that was actually the bare board material color most used at the time. Modern boards are often beige/ off-white before the soldermask is applied. You could modify the board to apply a soldermask to all traces and graphics to mimic the original color scheme but I am not sure how that will turn out in practice.
-* The silkscreen layer I have created in this file was meant to mimic the lettering and symbol styles seen on similar computer boards of the era. I understand however many may find it against the spirit of pong modding to apply a soldermask since it makes it much harder to solder things like decoupling caps to traces. However if you are looking for a cycle-accurate, long-lasting reproduction I would reccomend the soldermask and silkscreen too, if you are a newbie.
+* This board has not been previously fabricated from the published gerber files. Any manufacturing you commission is at your own risk and I assume no responsibility for any issues that may arise.
+* For max historical accuracy, I have drawn a soldermask over the entire board, so that manufacturers know to exclude the mask everywhere. If you want a soldermask on this board, you should re-export the soldermask layer after deleting the large soldermask zone that occupies most of the board (excluding the edge finger zone)
+* The silkscreen layer I have created in this file was meant to mimic the lettering and symbol styles seen on similar computer boards of the era. If you prefer to use it please also remember to re-export the soldermask layer described in the point above.
 * There are some open questions in regards to what appropriate substitutions can be made regarding TTL chips on the board. Pong was built with quite a bit more sensitivity than usual to cycle timings than other systems. I am nowhere near an authority on this, but chatGPT tells me some are ok and some are not. Dr Hugo Holden mentions specifically in his paper than an NE555N NMOS timer must be used, and not a CMOS 555, to make this work correctly. below is what ChatGPT spit out:
 
 ## Tier 1 - Buy confidently as substitutes
@@ -93,20 +102,20 @@ Below is my complete list of errata I found while working on this project, for e
 These errors were found by treating the PCB scan's traces as definitive and checking first for schematic/trace translation mistakes on my end, then if ambiguity remained referencing the original 1 page Atari schematic.
 
 ## Errors Fixed
-* H1C pins 9 and 10 are switched, 9 should be connected to vreset (original atari schematic is correct)
+* H1 pins 9 and 10 are switched, 9 should be connected to vreset (original atari schematic is correct)
 * C5 pin mapping should be: 7-A,1-B,2-C,6-D (noted by lakeside arcade)
-* G1B pins 5 and 6 are switched, 6 should be /HVID and 5 should be /VVID (original atari schematic is correct)
-* C1D PINS 12 and 13 are switched, 12 should be ATTRACT and 13 should be SC (original atari schematic is correct)
-* Global net label for VPOS256 was missing between pins 15 of A3 and pin 5 of E2B on sheet "VBALLCNTR" (original schematic showed this connection)
-* Connection for net "VPOS16" was missing between A3 pin 14 and C3 pin 2 on sheet "VBALLCNTR"(original schematic showed this connection)
-* Connection for net "VPOS32" was missing between A3 pin 13 and C3 pin 4 on sheet "VBALLCNTR" (original schematic showed this connection)
+* G1p5 and 6 are switched, 6 should be /HVID and 5 should be /VVID (original atari schematic is correct)
+* C1p12 and p13 are switched, 12 should be ATTRACT and 13 should be SC (original atari schematic is correct)
+* Global net label for VPOS256 was missing between A3p15 andE2p5 on sheet "VBALLCNTR" (original schematic showed this connection)
+* Connection for net "VPOS16" was missing between A3p14 and C3p2 on sheet "VBALLCNTR"(original schematic showed this connection)
+* Connection for net "VPOS32" was missing between A3p13 and C3p4 on sheet "VBALLCNTR" (original schematic showed this connection)
 * A2A was erroneously labeled as H2A on sheet "VBALLCTRL" on the 2007 revision of the schematic.
-* some pin mappings between A3 and B3 were incorrect. pins 1 should connect together to +3v, and A3 pin 10 connect with B3 pin 7 to +5V
-* F5A pins 2 and 3 are switched, pin 2 should be "R" and 3 should be the "MISSED" net (original schematic showed this connection)
-* Added global net label "R" between H3B pin 8 and H4B pin 5 (original schematic showed this connection)
-* Added global net label "L" between H3B pin 8 and H4D pin 13 (original schematic showed this connection)
-* On Paddle2 Pins 8,11 on A8 were mismapped to A7 pins 4,5. A8 pin 8 maps to A7 pin 5, relabeled as C2, A8p11 maps to A7p4 and relabeled as D2. the original schematic is correct but it is hard to read.
-* On Paddle1 pins 9,10, and 12 of A7 were mismapped to pins 9,12+1,and 8 respectively. they have been corrected to match the original schematic
+* Some pin mappings between A3 and B3 were incorrect. pins 1 should connect together to +3v, and A3 pin 10 connect with B3p7 to +5V
+* F5p2 and 3 are switched, p2 should be "R" and 3 should be the "MISSED" net (original schematic showed this connection)
+* Added global net label "R" between H3p8 and H4p5 (original schematic showed this connection)
+* Added global net label "L" between H3p8 and H4p13 (original schematic showed this connection)
+* On Paddle2 A8p8,11 were mismapped to A7p4,5. A8p8 maps to A7p5, relabeled as C2, A8p11 maps to A7p4 and relabeled as D2. the original schematic is correct but it is hard to read.
+* On Paddle1 A7p9,10,12 were mismapped to pins 9,12+1,and 8 respectively. they have been corrected to match the original schematic
 * G5p1 and G5p2 were swapped, 1 should be "4V" and "2" should be "VBLANKING" 
 * Connected B5p10 to the pullup network. Original schematic showed this connection.
 * Connected A3p1 and B3p1 to the pullup net instead of +5V
@@ -128,11 +137,11 @@ These errors were found by treating the PCB scan's traces as definitive and chec
 * Schematics did not show a connection between F4 pin 5 and g4 pin 5. establlished an unknown net to connect them, and removed a capacitor symbol that appears duplicated
 * E7p3 was mistakenly tied to the "CLOCK" net. it should be in the "HRESET" net
 * Video sync resistor 22K was mislabeled, actually 2.2K
-* The pull-up resistor network is actually composed of 2 resistors, one left of D9 and one left of B4. I have added another corresponding resistor to the schematic. I also added independent net labels to them, as some ICs are connected only to one or the other
+* The pull-up resistor network is actually composed of 2 resistors, one left of D9 and one left of B4. I have added another corresponding resistor to the schematic. I also added independent net labels to them and reassigned the appropriate pins, as some ICs are connected only to one or the other
 
 ## Clarifications
 
-* made some general reduction in wires by increasing use of global net labels
+* Made some general reduction in wires by increasing use of global net labels
 * Renamed net "HBLANK" to "HBLANKING" to enforce like nets for DRC
 * Renamed G7p10 net from "~HBLANK" to "/HBLANKING" to indicate like nets
 * Renamed net "CLK" as "CLOCK" to clarify they are the same net
