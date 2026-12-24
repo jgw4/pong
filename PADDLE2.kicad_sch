@@ -6,10 +6,10 @@
 	(paper "USLetter")
 	(title_block
 		(title "PONG")
-		(date "2026-12-23")
+		(date "2026-12-24")
 		(rev "E")
 		(company "ATARI(R), Inc.")
-		(comment 1 "REVISED: @JGW4 - 2026")
+		(comment 1 "REVISED: GITHUB.COM/SPARR0HAWK - 2026")
 		(comment 2 "REDRAWN: DAN BORIS - 2006/2007")
 		(comment 3 "ORIGINAL DESIGNER: ALLAN ALCORN-1972")
 		(comment 4 "PLAYER 2 PADDLE CIRCUIT")
@@ -4174,6 +4174,29 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 60.96 85.09)
+		(end 110.49 101.6)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0e5f2011-63a6-4e79-a367-5245f7be0493")
+	)
+	(text "TO FIX BUG #4 - LIMITED PADDLE RANGE\n(HOLDEN,P81)\n\nDISCONNECT ~{256V} NET FROM UA9\nAND USE ~{VBLANKING} INSTEAD\nADD 1-2 ADDITIONAL 1N4148/1N914\nDIODES IN SERIES ON PIN 7"
+		(exclude_from_sim no)
+		(at 64.77 93.218 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98801182-b778-4245-92d9-6c717cacef0f")
+	)
 	(junction
 		(at 64.77 57.15)
 		(diameter 0)
@@ -4267,6 +4290,16 @@
 			(type default)
 		)
 		(uuid "09346534-f7f2-4d3e-916e-9daafd48ab0d")
+	)
+	(polyline
+		(pts
+			(xy 59.69 76.2) (xy 59.69 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c40f3b3-185e-45fe-9136-aea7b50f35b8")
 	)
 	(wire
 		(pts
@@ -4567,6 +4600,16 @@
 			(type default)
 		)
 		(uuid "afae9791-273c-423c-b6d6-3d6cf31968f4")
+	)
+	(polyline
+		(pts
+			(xy 59.69 88.9) (xy 63.5 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b08a8899-f5cb-4476-82e1-ce1abb489981")
 	)
 	(wire
 		(pts

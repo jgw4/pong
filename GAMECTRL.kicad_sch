@@ -6,10 +6,10 @@
 	(paper "USLetter")
 	(title_block
 		(title "PONG")
-		(date "2026-12-23")
+		(date "2026-12-24")
 		(rev "E")
 		(company "ATARI(R), Inc.")
-		(comment 1 "REVISED: @JGW4 - 2026")
+		(comment 1 "REVISED: GITHUB.COM/SPARR0HAWK - 2026")
 		(comment 2 "REDRAWN: DAN BORIS - 2006/2007")
 		(comment 3 "ORIGINAL DESIGNER: ALLAN ALCORN-1972")
 		(comment 4 "GAME CONTROL CIRCUIT")
@@ -5171,12 +5171,6 @@
 		(uuid "219cfd67-88b7-495c-beb4-367883af64d3")
 	)
 	(junction
-		(at 189.23 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2a8bfae2-5fc5-4c6b-aff9-947b3a6006bb")
-	)
-	(junction
 		(at 143.51 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5389,16 +5383,6 @@
 			(type default)
 		)
 		(uuid "27f461ef-d24d-4d06-a3c8-8bf49a6a504f")
-	)
-	(wire
-		(pts
-			(xy 189.23 77.47) (xy 189.23 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c306e18-473b-41e7-897b-5711503a78a9")
 	)
 	(wire
 		(pts
@@ -5702,7 +5686,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 83.82) (xy 189.23 91.44)
+			(xy 189.23 77.47) (xy 189.23 91.44)
 		)
 		(stroke
 			(width 0)
@@ -5879,16 +5863,6 @@
 			(type default)
 		)
 		(uuid "a8d550d5-0d71-4884-bb6b-2df9a564b535")
-	)
-	(wire
-		(pts
-			(xy 189.23 83.82) (xy 187.96 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa3a4c31-897c-4eda-96fc-4d7c87b2c7a0")
 	)
 	(wire
 		(pts
@@ -6294,9 +6268,9 @@
 			)
 		)
 	)
-	(global_label "TOGAMECTL"
+	(global_label "BALL"
 		(shape input)
-		(at 187.96 83.82 180)
+		(at 189.23 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6306,7 +6280,7 @@
 		)
 		(uuid "3f92bf1c-7cfd-42ae-9d81-1629ded15859")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 174.452 83.82 0)
+			(at 175.722 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

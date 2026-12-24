@@ -6,10 +6,10 @@
 	(paper "A")
 	(title_block
 		(title "PONG")
-		(date "2026-12-23")
+		(date "2026-12-24")
 		(rev "E")
 		(company "ATARI(R), Inc.")
-		(comment 1 "REVISED: @JGW4 - 2026")
+		(comment 1 "REVISED: GITHUB.COM/SPARR0HAWK - 2026")
 		(comment 2 "REDRAWN: DAN BORIS - 2006/2007")
 		(comment 3 "ORIGINAL DESIGNER: ALLAN ALCORN-1972")
 		(comment 4 "NET GENERATOR CIRCUIT")
@@ -2017,6 +2017,29 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 26.67 95.25)
+		(end 67.31 111.76)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "56d0d90e-970c-402a-8a9b-c9f85ee81115")
+	)
+	(text "F3P9 TIE TO NET \"1H\" \"CLOCK\" TO\n\"1H\" TO FIX BUG#2 - WEAK NET VIDEO\nSIGNAL (HOLDEN P78)\n\nPREVALENT WHEN USING SN7493AN\nICS INSTEAD OF SN7493N"
+		(exclude_from_sim no)
+		(at 65.786 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "13251434-3a46-4b84-8211-a20f9c595201")
+	)
 	(no_connect
 		(at 101.6 101.6)
 		(uuid "97ae5e80-c33c-4709-912b-c387594d58e3")
@@ -2050,6 +2073,16 @@
 			(type default)
 		)
 		(uuid "12f24df9-969c-4645-8949-e30e2621c509")
+	)
+	(polyline
+		(pts
+			(xy 66.04 104.14) (xy 76.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca6dab3-553d-4114-922a-db44baf029cd")
 	)
 	(wire
 		(pts
@@ -2125,7 +2158,7 @@
 			)
 		)
 	)
-	(global_label "VBLANK"
+	(global_label "VBLANKING"
 		(shape input)
 		(at 142.24 96.52 180)
 		(fields_autoplaced yes)

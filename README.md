@@ -22,6 +22,8 @@ This repository contains a 1:1 reverse-engineering of the original SYGYZY "PONG"
 
 This project is the first that I know of where the Atari schematic has been fully digitized and reconciled with the actual board traces via DRC. This board's schematic can be considered as error-free and definitive as the originals, due to extensive corrections done to a set of segmented schematics first drawn up by one "Dan Boris c. 2006/7, reconciled with the board traces themselves and the original 1-page Atari Schematic. For a full list of changes from Dan's Schematic, see the [Errata Section](#fixed-schematic-errata) below.
 
+The schematics also include complete annotated fixes for all 6 known PONG bugs, as described in Dr. Hugo Holden in his [paper about pong](https://www.worldphaco.com/uploads/LAWN_TENNIS.pdf). these fixes are not incorporated into the circuit, rather annotated separately with graphic lines and dashed boxes.
+
 # Why
 My hope is that this can serve as:
 1) a teaching tool for others who want to learn TTL logic
