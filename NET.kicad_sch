@@ -2018,7 +2018,7 @@
 		)
 	)
 	(rectangle
-		(start 26.67 95.25)
+		(start 21.59 95.25)
 		(end 67.31 111.76)
 		(stroke
 			(width 0)
@@ -2029,7 +2029,7 @@
 		)
 		(uuid "56d0d90e-970c-402a-8a9b-c9f85ee81115")
 	)
-	(text "F3P9 TIE TO NET \"1H\" \"CLOCK\" TO\n\"1H\" TO FIX BUG#2 - WEAK NET VIDEO\nSIGNAL (HOLDEN P78)\n\nPREVALENT WHEN USING SN7493AN\nICS INSTEAD OF SN7493N"
+	(text "F3P9 TIE TO NET \"1H\" INSTEAD OF\n\"CLOCK\" TO FIX BUG#2 - WEAK NET VIDEO\nSIGNAL (HOLDEN P78)\n\nPREVALENT WHEN USING SN7493AN\nICS INSTEAD OF SN7493N"
 		(exclude_from_sim no)
 		(at 65.786 104.14 0)
 		(effects

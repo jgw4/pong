@@ -8471,7 +8471,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b21a6b73-eca1-4e99-ad2e-0186f3f4b98d")
-		(property "Reference" "U2"
+		(property "Reference" "UD1"
 			(at 237.49 58.3498 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8569,7 +8569,7 @@
 		(instances
 			(project "pong"
 				(path "/6c55baa6-be38-444e-ac95-9cecf812b759/26467160-44fa-4c81-9ccb-31b6fa9d6e1e"
-					(reference "U2")
+					(reference "UD1")
 					(unit 5)
 				)
 			)
